@@ -6,3 +6,4 @@
 
 * [[County Entity ID Dictionary]]
 * [[Subgroup Data Dictionary]]
+* [[Entity Type]]
