@@ -1,17 +1,18 @@
 <div class="row">
   <div class="column">
-    <img src="./logos/MAG-logo1.png" width="200">
+    <img src="./images/MAG-logo1.png" width="200">
   </div>
 </div>
 
-* [[Home]]
-* [[Schools Data Schema]]
+- [[Home]]
+- [[Schools Data Schema]]
+
 ### Reference
 
-* [[County Entity ID Dictionary]]
-* [[Subgroup Data Dictionary]]
-* [[Entity Type]]
-* [[Entity Class]]
-* [[District Type]]
-* [[School Type]]
-* [[Model]]
+- [[County Entity ID Dictionary]]
+- [[Subgroup Data Dictionary]]
+- [[Entity Type]]
+- [[Entity Class]]
+- [[District Type]]
+- [[School Type]]
+- [[Model]]
