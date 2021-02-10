@@ -14,12 +14,10 @@
 | SubGroup | Sub group see reference document for key | Short |
 | Title1 | Sub group see reference document for key | Short |
 | AchvProfile | Achievement profile or letter grades for each school | Text, 2 |
-| FRL_PCG | Schools free and reduced lunch percentage | Double |
-
+| FRL_PCT | Schools free and reduced lunch percentage | Double |
 | Enrl_Female | Count of students who reported Female as their gender | Double
 | Enrl_Male | Count of students who reported Male as their gender | Double
-| Enrl\_Gender\_Total | Total count of registered students.  Total may be different from aggregated total due to student redactions.   | Double
-
+| Enrl_GenderTotal | Total count of registered students.  Total may be different from aggregated total due to student redactions.   | Double
 | Enrl_White | Count includes only students who reported White as their sole race and did not report Hispanic/Latino ethnicity | Double
 | Enrl_Hispanic | Count includes students of any race who identify as Hispanic or Latino | Double
 | Enrl_Black | Count includes only students who reported African American as their sole race and did not report Hispanic/Latino ethnicity | Double
@@ -28,8 +26,6 @@
 | Enrl_PacificIslander | Count includes only students who reported Native Hawaiian or Other Pacific Islander as their sole race and did not report Hispanic/Latino ethnicity | Double
 | Enrl_Multiracial | Count includes any combination of two or more races and not Hispanic/Latino ethnicity | Double
 | Enrl_RaceTotal | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
-
-
 | Enrl_PS | Count of registered preschoolers | Double
 | Enrl_KG | Count of registered kindergarteners | Double
 | Enrl_G1 | Count of registered 1st graders | Double
