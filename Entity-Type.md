@@ -1,4 +1,4 @@
-## School Entity Type	
+## Entity Type	
 | Definition | Code |
 |:---:|:---:|
 | Unknown | 00 |
