@@ -5,5 +5,6 @@
     <img src="./logos/MAG-logo1.png" width="200">
   </div>
 </div>
+[[logos/MAG-logo1.png]]
 
 # AZ Schools Data Schema Wiki #
