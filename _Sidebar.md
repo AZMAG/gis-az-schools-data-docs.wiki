@@ -1,4 +1,8 @@
-![](http://geo.azmag.gov/maps/images/maglogo_black.png)
+<div class="row">
+  <div class="column">
+    <img src="./logos/MAG-logo1.png" width="200">
+  </div>
+</div>
 
 * [[Home]]
 * [[Schools Data Schema]]
