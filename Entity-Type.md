@@ -2,5 +2,7 @@
 | Definition | Code |
 |:---:|:---:|
 | Unknown | 00 |
-| District | 01 |
-| School | 02 |
+| State | 01 |
+| County | 02 |
+| District | 03 |
+| School | 04 |
