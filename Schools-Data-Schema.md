@@ -42,3 +42,10 @@
 | Enrl_G11 | Count of registered 11th graders | Double
 | Enrl_G12 | Count of registered 12th graders | Double
 | Enrl_GradeTotal | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
+| No_Graduated_4yr | Number of students graduated in 4 years | Double
+| No_In_Cohort_4yr | Number of students in the graduating cohort in 4 years | Double
+| Graduated_PCT_4yr | Percent of students graduated in 4 years | Double
+| No_Graduated_5yr | Number of students graduated in 5 years | Double
+| No_In_Cohort_5yr | Number of students in the graduating cohort in 5 years | Double
+| Graduated_PCT_5yr | Percent of students graduated in 5 years | Double
+| DropOut_PCT | Percent of students who have dropped out of schools | Double
