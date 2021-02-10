@@ -6,11 +6,11 @@
 | CountyEntityID | The registered county Entity ID number | Double |
 | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | SchoolEntityID | The registered school Entity ID number | Double |
-| EntityType | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul> | Short |
-| EntityClass | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul> | Short |
-| DistrictType | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul> | Short |
-| SchoolType | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul> | Short |
-| Model | Name of School or District | Short |
+| EntityType | Entity Types see reference document for key<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul> | Short |
+| EntityClass | Classification of Entity see reference document for key<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul> | Short |
+| DistrictType | District Types see reference document for key<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul> | Short |
+| SchoolType | School Types see reference document for key<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul> | Short |
+| Model | see reference document for key | Short |
 
 | EntityType | Name of School or District | Text, 100 |
 
