@@ -9,8 +9,8 @@
 
 ### Data Tables
 
-- [[FRL_Master]]
-- [[TitleI_Master]]
+- [[FRL Master]]
+- [[Title I Master]]
 
 ### Reference
 
