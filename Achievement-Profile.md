@@ -1,6 +1,6 @@
 ### Achievement Profile Or Letter Grades
 	
-| Definition | Code |
+| Code | Definition |
 |:---:|:---:|
 | A | A |
 | AA | A-ALT |
