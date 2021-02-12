@@ -12,9 +12,9 @@
 | CA | C-ALT |
 | CU | Letter grade is under appeal |
 | D | D |
-| D | D-ALT |
+| DA | D-ALT |
 | DU | Letter grade is under appeal |
 | F | F |
 | P | Letter grade is still undergoing calculation |
-| NR | F |
-| UR | F |
+| NR | School is not rated due to insufficient data, primarily because the school did not have a sufficient number of students |
+| UR | Unrated |
