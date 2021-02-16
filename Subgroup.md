@@ -12,7 +12,7 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Black**            |  **B**  | 6 | African American = Includes only students who reported Black   or African American as their sole race and did not report Hispanic/Latino   ethnicity.                                        |
 | **Pacific Islander** |  **P**  | 7 | Native Hawaiian/Other Pacific Islander = Includes only   students who reported Native Hawaiian or Other Pacific Islander as their sole   race and did not report Hispanic/Latino ethnicity.  |
 | **White**            |  **W**  | 8 | White = Includes only students who reported White as their   sole race and did not report Hispanic/Latino ethnicity.                                                                         |
-| **Two or More**      |  **R**  | 9 | Two or more races = Includes any combination of two or more   races and not Hispanic/Latino ethnicity.                     
+| **Multiracial**      |  **R**  | 9 | Multiracial or Two or more races = Includes any combination of two or more   races and not Hispanic/Latino ethnicity.                     
 | **FRL**      | **T** | 10 | Economically Disadvantaged =   Students qualified for Free or Reduced lunch, Also listed as Income Eligibility 1 and 2    |
 | **Migrant**  | **G** | 11 | Migrant = Students identified as having a Migrant Student need                  |
 | **SPED**     | **S** | 12 | Students with Disabilities = Students with a disability                         |
