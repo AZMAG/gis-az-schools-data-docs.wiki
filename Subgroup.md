@@ -13,12 +13,12 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Pacific Islander** |  **P**  | 7 | Native Hawaiian/Other Pacific Islander = Includes only   students who reported Native Hawaiian or Other Pacific Islander as their sole   race and did not report Hispanic/Latino ethnicity.  |
 | **White**            |  **W**  | 8 | White = Includes only students who reported White as their   sole race and did not report Hispanic/Latino ethnicity.                                                                         |
 | **Two or More**      |  **R**  | 9 | Two or more races = Includes any combination of two or more   races and not Hispanic/Latino ethnicity.                     
-| **FRL**      | **T** | 10 | Economically Disadvantaged =   Students qualified for Free or Reduced lunch     |
+| **FRL**      | **T** | 10 | Economically Disadvantaged =   Students qualified for Free or Reduced lunch, Also listed as Income Eligibility 1 and 2    |
 | **Migrant**  | **G** | 11 | Migrant = Students identified as having a Migrant Student need                  |
 | **SPED**     | **S** | 12 | Students with Disabilities = Students with a disability                         |
 | **ELL**      | **L** | 13 | Limited English Proficient = Students identified as English   language learners |
 | **Homeless** | **E** | 14 | Homeless = Students identified as having a Homeless student   need              |
-| **Free Lunch** | **F** | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch     |
-| **Reduced Lunch** | **R** | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch            |
+| **Free Lunch** | **F** | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch, Also listed as Income Eligibility 1     |
+| **Reduced Lunch** | **R** | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch, Also listed as Income Eligibility 2           |
 | **Military** | **MI** | 17 | Military - Active Duty military family|
 | **Foster Care** | **FC** | 18 | Students in foster care|
