@@ -5,4 +5,4 @@ The content area of the assessment
 |-------|:--------:|-------------------|
 | ELA | 675 | English Language Arts |
 | MATH | 677 | Mathematics |
-| SCI | 678 | Science |
+| SCI | 679 | Science |
