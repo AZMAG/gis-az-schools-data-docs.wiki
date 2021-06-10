@@ -31,11 +31,11 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     EntityID     | State, County, District, School          | The registered School, District or Charter Holder Entity ID number. This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
 |  CountyEntityID  | State, County, District, School           | <ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>                    | Double          |
 | DistrictEntityID | State, County, District, School | The registered district or charter holder Entity ID number                    | Double          |
-|  SchoolEntityID  | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                    | Double         |
+|  SchoolEntityID  | State, County, District, School | The registered school or charter school Entity ID number                 | Double         |
 |   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
 |    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
-|     NCES_DID     |           |                     | Text, 7          |
-|     NCES_SID     |           |                     | Text, 12          |
+|     NCES_DID     |           | The NCES District ID is a 7 digit code                    | Text, 7          |
+|     NCES_SID     |           | The NCES School ID is a 12 digit code                    | Text, 12          |
 |     ADEQ_ID      |           |                     | Double          |
 |      PreID       |           |                     | Double          |
 |     MAGSCHID     |           |                     | Double         |
@@ -53,7 +53,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |      PCity       |           | The physical city where the school is located – i.e. Phoenix                    | Text, 50          |
 |      PState      |           | The physical state where the school is located – i.e. AZ                    | Text, 2          |
 |       ZIP5       |           | The physical ZIP code where the school is located – i.e. 85003                    | Text, 5          |
-|       ZIP4       |           |                     | Text, 4          |
+|       ZIP4       |           | The physical ZIP code plus 4 digits where the school is located – i.e. XXXX                    | Text, 4          |
 |   GradeLevels    |           |                     | Text, 50          |
 |     MinGrade     |           |                     | Text, 3          |
 |     MaxGrade     |           |                     | Text, 3          |
@@ -63,10 +63,10 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |       Elem       |           |                     | Short          |
 |       Midd       |           |                     | Short          |
 |       High       |           |                     | Short          |
-|      Phone       |           |                     | Text, 14          |
-|     Website      |           |                     | Text, 255          |
-|    NCES_LCode    |           |                     | Short          |
-|      Locale      |           |                     | Text, 25          |
+|      Phone       |           | The phone number of the physical location                    | Text, 14          |
+|     Website      |           | Entity Website                    | Text, 255          |
+|    NCES_LCode    |           | The NCES locale framework number classification                    | Short          |
+|      Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>                    | Text, 25          |
 |      Status      |           |                     | Text, 6          |
 |     ADD_YEAR     |           |                     | Short          |
 |     DEL_YEAR     |           |                     | Short          |
