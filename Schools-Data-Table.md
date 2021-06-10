@@ -15,8 +15,8 @@ The data are created to serve as base information for use in GIS systems for a v
 ## Description
 This data set is a general reference for schools or "learning sites" in Arizona. It represents schools from the AZ Department of Education, both public schools and charter schools.
 
-[NCES](https://nces.ed.gov/ccd/schoolsearch/)
-[ADE School Finance](http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx)
+* [NCES](https://nces.ed.gov/ccd/schoolsearch/)
+* [ADE School Finance](http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx)
 
 ## Credits
 Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG)
@@ -28,7 +28,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 
 | MAG Column Name  | Geography | Definition & Values | Data Type |
 | :--------------: | :-------: | ------------------- | :-------: |
-|     EntityID     |           |                     |           |
+|     EntityID     |           | The registered School, District or Charter Holder Entity ID number. This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
 |  CountyEntityID  |           |                     |           |
 | DistrictEntityID |           |                     |           |
 |  SchoolEntityID  |           |                     |           |
