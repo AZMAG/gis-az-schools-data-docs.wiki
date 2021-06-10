@@ -8,7 +8,7 @@
 # Arizona Schools Data Table
 
 ## Tags
->points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona
+`points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona`
 
 ## Summary
 The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
