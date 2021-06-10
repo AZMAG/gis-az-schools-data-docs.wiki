@@ -35,13 +35,13 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |  SchoolEntityID  | State, County, District, School | The registered school Entity ID number – This number should be unique and not duplicated in this column                 | Double         |
 |   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
 |    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
-|     NCES_DID     |           | The NCES District ID is a 7 digit code                    | Text, 7          |
-|     NCES_SID     |           | The NCES School ID is a 12 digit code                    | Text, 12          |
+|     NCES_DID     |           | The National Center for Education Statistics (NCES) District ID                    | Text, 7          |
+|     NCES_SID     |           | The National Center for Education Statistics (NCES) School ID                     | Text, 12          |
 |     ADEQ_ID      |           |                     | Double          |
 |      PreID       |           |                     | Double          |
 |     MAGSCHID     |           |                     | Double         |
 |      MAG_ID      |           |                     | Double          |
-|    CountyName    | State, County, District, School | Name of County - i.e. Maricopa                                                                                              | Text, 25          |
+|    CountyName    | State, County, District, School | The name of county in which a district or school is located. - i.e. Maricopa                                                                                              | Text, 25          |
 |   DistrictName   | State, County, District, School | Name of District or charter holder                                                                                        | Text, 100          |
 |    SchoolName    | State, County, District, School | Name of school                                                                                        | Text, 100          |
 |     ALT_NAME     | State, County, District, School |                     | Text, 100          |
@@ -55,10 +55,10 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |      PState      |           | The physical state where the school is located – i.e. AZ                    | Text, 2          |
 |       ZIP5       |           | The physical ZIP code where the school is located – i.e. 85003                    | Text, 5          |
 |       ZIP4       |           | The physical ZIP code plus 4 digits where the school is located – i.e. XXXX                    | Text, 4          |
-|   GradeLevels    |           |                     | Text, 50          |
-|     MinGrade     |           |                     | Text, 3          |
-|     MaxGrade     |           |                     | Text, 3          |
-|   GradesServed   |           |                     | Text, 25          |
+|   GradeLevels    |           | List of all the grade levels offered in the school or district.                    | Text, 50          |
+|     MinGrade     |           | Minimum grade level offered in the school or district.                    | Text, 3          |
+|     MaxGrade     |           | Maximum grade level offered in the school or district.                    | Text, 3          |
+|   GradesServed   |           | The lowest and highest grade level offered in the school or district.                    | Text, 25          |
 |    KinderType    |           |                     | Text, 30          |
 |       PreK       |           |                     | Short          |
 |       Elem       |           |                     | Short          |
