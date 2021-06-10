@@ -5,11 +5,12 @@
 </div>
 
 - [[Home]]
-- [[Schools Data Schema]]
+
 
 ### Data Tables
 
 - [[Schools Data Table]]
+- [[Schools Data Schema]]
 - [[FRL Master]]
 - [[Title I Master]]
 
