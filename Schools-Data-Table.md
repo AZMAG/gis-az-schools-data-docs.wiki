@@ -49,7 +49,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |    EntityType    | State, County, District, School          | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>                    | Text, 25          |
 |   DistrictType   | State, County, District, School           | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>                    | Text, 25          |
 |    SchoolType    | State, County, District, School          | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>                     | Text, 25          |
-|      Model       |           |                     | Text, 15          |
+|      Model       |    School       | What ADE A-F Letter grade model is used to determine schools letter grade.                    | Text, 15          |
 |     PAddress     |           | The physical location address where the school is located - i.e. 302 N 1st Ave                    | Text, 75          |
 |      PCity       |           | The physical city where the school is located – i.e. Phoenix                    | Text, 50          |
 |      PState      |           | The physical state where the school is located – i.e. AZ                    | Text, 2          |
@@ -59,12 +59,12 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     MinGrade     |           | Minimum grade level offered in the school or district.                    | Text, 3          |
 |     MaxGrade     |           | Maximum grade level offered in the school or district.                    | Text, 3          |
 |   GradesServed   |           | The lowest and highest grade level offered in the school or district.                    | Text, 25          |
-|    KinderType    |           |                     | Text, 30          |
-|       PreK       |           |                     | Short          |
-|       Elem       |           |                     | Short          |
-|       Midd       |           |                     | Short          |
-|       High       |           |                     | Short          |
-|      Phone       |           | The phone number of the physical location                    | Text, 14          |
+|    KinderType    |           | What type of if any Kindergarten programs are available. <ul><li>Full Day</li><li>Half Day</li><li>Half and Full Day</li><li>N/A</li></ul>                     | Text, 30          |
+|       PreK       |           | Whether a school has a preK school grade program [0,1]                    | Short          |
+|       Elem       |           | Whether a school has a elementary school grade program [0,1]                     | Short          |
+|       Midd       |           | Whether a school has a middle school grade program [0,1]                     | Short          |
+|       High       |           | Whether a school has a high school grade program [0,1]                     | Short          |
+|      Phone       |           | The phone number of the physical location.  (xxx) xxx-xxxx                    | Text, 14          |
 |     Website      |           | Entity Website                    | Text, 255          |
 |    NCES_LCode    |           | The NCES locale framework number classification                    | Short          |
 |      Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>                    | Text, 25          |
