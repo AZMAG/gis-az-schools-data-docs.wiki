@@ -1,13 +1,14 @@
-# Arizona Schools Data Table
 <div class="row">
   <div class="column">
     <img src="./images/MAG-logo1.png" width="200">
-   <img src="./images/arizona-edu-logo_200px.png" width="200">
+    <img src="./images/arizona-edu-logo_200px.png" width="200">
   </div>
 </div>
 
+# Arizona Schools Data Table
+
 ## Tags
-points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona
+>points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona
 
 ## Summary
 The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
