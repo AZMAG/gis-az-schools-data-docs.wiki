@@ -9,6 +9,7 @@
 
 ### Data Tables
 
+- [[Schools Data Table]]
 - [[FRL Master]]
 - [[Title I Master]]
 
