@@ -29,8 +29,8 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | MAG Column Name  | Geography | Definition & Values | Data Type |
 | :--------------: | :-------: | ------------------- | :-------: |
 |     EntityID     |           | The registered School, District or Charter Holder Entity ID number. This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
-|  CountyEntityID  |           |                     | Double          |
-| DistrictEntityID |           |                     | Double          |
+|  CountyEntityID  |           | <ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>                    | Double          |
+| DistrictEntityID |           | The registered district or charter holder Entity ID number                    | Double          |
 |  SchoolEntityID  |           |                     | Double         |
 |   DistrictCTDS   |           |                     | Text, 9          |
 |    SchoolCTDS    |           |                     | Text, 9          |
@@ -40,9 +40,9 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |      PreID       |           |                     | Double          |
 |     MAGSCHID     |           |                     | Double         |
 |      MAG_ID      |           |                     | Double          |
-|    CountyName    |           |                     | Text, 25          |
-|   DistrictName   |           |                     | Text, 100          |
-|    SchoolName    |           |                     | Text, 100          |
+|    CountyName    |           | Name of County - i.e. Maricopa                                                                                              | Text, 25          |
+|   DistrictName   |           | Name of District or charter holder                                                                                        | Text, 100          |
+|    SchoolName    |           | Name of school                                                                                        | Text, 100          |
 |     ALT_NAME     |           |                     | Text, 100          |
 |   EntityClass    |           |                     | Text, 25          |
 |    EntityType    |           |                     | Text, 25          |
