@@ -29,52 +29,50 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | MAG Column Name  | Geography | Definition & Values | Data Type |
 | :--------------: | :-------: | ------------------- | :-------: |
 |     EntityID     |           | The registered School, District or Charter Holder Entity ID number. This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
-|  CountyEntityID  |           |                     |           |
-| DistrictEntityID |           |                     |           |
-|  SchoolEntityID  |           |                     |           |
-|   DistrictCTDS   |           |                     |           |
-|    SchoolCTDS    |           |                     |           |
-|     NCES_DID     |           |                     |           |
-|     NCES_SID     |           |                     |           |
-|     ADEQ_ID      |           |                     |           |
-|      PreID       |           |                     |           |
-|     MAGSCHID     |           |                     |           |
-|      MAG_ID      |           |                     |           |
-|    CountyName    |           |                     |           |
-|   DistrictName   |           |                     |           |
-|    SchoolName    |           |                     |           |
-|     ALT_NAME     |           |                     |           |
-|   EntityClass    |           |                     |           |
-|    EntityType    |           |                     |           |
-|   DistrictType   |           |                     |           |
-|    SchoolType    |           |                     |           |
-|      Model       |           |                     |           |
-|     PAddress     |           |                     |           |
-|      PCity       |           |                     |           |
-|      PState      |           |                     |           |
-|       ZIP5       |           |                     |           |
-|       ZIP4       |           |                     |           |
-|   GradeLevels    |           |                     |           |
-|     MinGrade     |           |                     |           |
-|     MaxGrade     |           |                     |           |
-|   GradesServed   |           |                     |           |
-|    KinderType    |           |                     |           |
-|       PreK       |           |                     |           |
-|       Elem       |           |                     |           |
-|       Midd       |           |                     |           |
-|       High       |           |                     |           |
-|      Phone       |           |                     |           |
-|     Website      |           |                     |           |
-|    NCES_LCode    |           |                     |           |
-|      Locale      |           |                     |           |
-|      Status      |           |                     |           |
-|     ADD_YEAR     |           |                     |           |
-|     DEL_YEAR     |           |                     |           |
-|    DEL_REASON    |           |                     |           |
-|      SOURCE      |           |                     |           |
-|      QA_QC       |           |                     |           |
-|       Loc        |           |                     |           |
-|       lat        |           |                     |           |
-|       lon        |           |                     |           |
-|       temp       |           |                     |           |
-|      maplit      |           |                     |           |
+|  CountyEntityID  |           |                     | Double          |
+| DistrictEntityID |           |                     | Double          |
+|  SchoolEntityID  |           |                     | Double         |
+|   DistrictCTDS   |           |                     | Text, 9          |
+|    SchoolCTDS    |           |                     | Text, 9          |
+|     NCES_DID     |           |                     | Text, 7          |
+|     NCES_SID     |           |                     | Text, 12          |
+|     ADEQ_ID      |           |                     | Double          |
+|      PreID       |           |                     | Double          |
+|     MAGSCHID     |           |                     | Double         |
+|      MAG_ID      |           |                     | Double          |
+|    CountyName    |           |                     | Text, 25          |
+|   DistrictName   |           |                     | Text, 100          |
+|    SchoolName    |           |                     | Text, 100          |
+|     ALT_NAME     |           |                     | Text, 100          |
+|   EntityClass    |           |                     | Text, 25          |
+|    EntityType    |           |                     | Text, 25          |
+|   DistrictType   |           |                     | Text, 25          |
+|    SchoolType    |           |                     | Text, 25          |
+|      Model       |           |                     | Text, 15          |
+|     PAddress     |           |                     | Text, 75          |
+|      PCity       |           |                     | Text, 50          |
+|      PState      |           |                     | Text, 2          |
+|       ZIP5       |           |                     | Text, 5          |
+|       ZIP4       |           |                     | Text, 4          |
+|   GradeLevels    |           |                     | Text, 50          |
+|     MinGrade     |           |                     | Text, 3          |
+|     MaxGrade     |           |                     | Text, 3          |
+|   GradesServed   |           |                     | Text, 25          |
+|    KinderType    |           |                     | Text, 30          |
+|       PreK       |           |                     | Short          |
+|       Elem       |           |                     | Short          |
+|       Midd       |           |                     | Short          |
+|       High       |           |                     | Short          |
+|      Phone       |           |                     | Text, 14          |
+|     Website      |           |                     | Text, 255          |
+|    NCES_LCode    |           |                     | Short          |
+|      Locale      |           |                     | Text, 25          |
+|      Status      |           |                     | Text, 6          |
+|     ADD_YEAR     |           |                     | Short          |
+|     DEL_YEAR     |           |                     | Short          |
+|    DEL_REASON    |           |                     | Text, 255          |
+|      SOURCE      |           |                     | Text, 50          |
+|      QA_QC       |           |                     | Short          |
+|       Loc        |           |                     | Text, 1          |
+|       lat        |           |                     | Double          |
+|       lon        |           |                     | Double          |
