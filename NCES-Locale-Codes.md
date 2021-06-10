@@ -1,5 +1,8 @@
 # National Center for Educational Statistics (NCES)
 
+### Locale, Urban-Centric
+An indication of school's location relative to a populous area. The locales assigned to school districts are based on the locale code of their schools, weighted by the size of the schools' membership. The urban-centric locale assignment system has been used starting in 2006-07. The locale code categories are defined below.
+
 | Locale Code  | Code Name | Definition |
 | :----------: | :-------: | :--------: |
 | 11 | City: Large | Territory inside an urbanized area and inside a principal city with population of 250,000 or more. |
