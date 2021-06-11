@@ -1,5 +1,5 @@
 ## County Entity ID	
-| GEOID | | EntityID | County |
+| GEOID | | EntityID | County Name |
 |:---:|:---:|:----:|----------|
 | 04000 | 000 | -1  | Arizona |
 | 04001 | 001 | 338 | Apache |
