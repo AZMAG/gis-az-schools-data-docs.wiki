@@ -8,5 +8,3 @@
 </li></ul>
 | D | Minimally Performing | <ul><li>Inadequate performance in proficiency, growth and/or 4 year graduation rate relative to the state average</li></ul>
 | F | Failing | <ul><li>Systematic failures in proficiency, growth and graduation rates (below 67%).</li><li>Performance is in bottom 5% of the state</li><li></ul>
-| | | |
-| | | |
