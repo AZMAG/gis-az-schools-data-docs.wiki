@@ -45,7 +45,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |   DistrictName   | State, County, District, School | Name of LEA, District or charter holder                                                                                        | Text, 100          |
 |    SchoolName    | State, County, District, School | Name of school                                                                                        | Text, 100          |
 |     ALT_NAME     | State, County, District, School | Alternative Name of school                    | Text, 100          |
-|   EntityClass    | State, County, District, School          | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul>                    | Text, 25          |
+|   EntityClass    | State, County, District, School          | Classification of Entity<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>                    | Text, 25          |
 |    EntityType    | State, County, District, School          | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>                    | Text, 25          |
 |   DistrictType   | State, County, District, School           | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>                    | Text, 25          |
 |    SchoolType    | State, County, District, School          | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>                     | Text, 25          |
