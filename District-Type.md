@@ -1,5 +1,7 @@
 ## District Type
 
+A District is a unit for administration of a school system comprising often comprising several schools.
+
 | Code | District Type | Definition |
 |:---:|:---:| ---------|
 | 00 | Unknown | The district type is not known  |
