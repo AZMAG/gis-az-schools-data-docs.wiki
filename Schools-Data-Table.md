@@ -29,15 +29,15 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 
 | MAG Column Name  | Geography | Definition & Values | Data Type |
 | :--------------: | :-------: | ------------------- | :-------: |
-|     EntityID     | State, County, District, School          | The unique identifying number given to the registered LEA, District, Charter Holder, or school School.  This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
+|     EntityID     | State, County, District, School          | The unique identifying number given to the registered LEA, District, Charter Holder, or School.  This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double |
 |  CountyEntityID  | State, County, District, School           | <ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>                    | Double          |
-| DistrictEntityID | State, County, District, School | The registered LEA, district or charter holder Entity ID number                    | Double          |
-|  SchoolEntityID  | State, County, District, School | The registered school Entity ID number – This number should be unique and not duplicated in this column                 | Double         |
+| DistrictEntityID | State, County, District, School | The unique identifying number given to the registered LEA, District or Charter Holder                    | Double          |
+|  SchoolEntityID  | State, County, District, School | The unique identifying number given to the registered School or Charter School – This number should be unique and not duplicated in this column                 | Double         |
 |   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public LEA, districts, charter holder districts.                   | Text, 9          |
 |    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public  schools and charter schools                    | Text, 9          |
-|     NCES_DID     |           | The National Center for Education Statistics (NCES) District ID                    | Text, 7          |
-|     NCES_SID     |           | The National Center for Education Statistics (NCES) School ID                     | Text, 12          |
-|     ADEQ_ID      |           | Arizona Department of Environmental Quality (ADEQ) School ID                    | Double          |
+|     NCES_DID     |           | The unique identifying number given to the LEA, District or Charter Holder by the National Center for Education Statistics (NCES) - District ID                    | Text, 7          |
+|     NCES_SID     |           | The unique identifying number given to the School or Charter School by the National Center for Education Statistics (NCES) - School ID                     | Text, 12          |
+|     ADEQ_ID      |           | The unique identifying number given to the educational site by the Arizona Department of Environmental Quality (ADEQ)                    | Double          |
 |      PreID       |           |                     | Double          |
 |     MAGSCHID     |           | Maricopa Association of Governments (MAG) unique school ID                    | Double         |
 |      MAG_ID      |           | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
