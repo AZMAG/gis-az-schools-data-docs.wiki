@@ -1,8 +1,12 @@
-### Model	
-| Definition | Code |
+### Model
+
+| Code | Definition |
 |:---:|:---:|
-| Unknown | 00 |
-| K-8 | 01 |
-| 9-12 | 02 |
-| Hybrid | 03 |
-| Alternative | 04 |
+| 00 | Unknown |
+| 01 | K-8 |
+| 02 | 9-12 |
+| 03 | Hybrid |
+| 04 | Alternative |
+| 05 | Accommodation |
+| 06 | Pre |
+| 07 | NR |
