@@ -1,5 +1,7 @@
 ## Entity Type
 
+Is the 
+
 | Code | Entity Type| Definition |
 |:---:|:---:| ----------------|
 | 00 | Unknown |  |
