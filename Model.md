@@ -1,7 +1,7 @@
 ### Model
 
-| Code | Definition |
-|:---:|:---:|
+| Code | Model | Definition |
+|:---:|:---:| ------|
 | 00 | Unknown |
 | 01 | K-8 |
 | 02 | 9-12 |
