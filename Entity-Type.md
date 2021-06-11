@@ -1,8 +1,10 @@
-## Entity Type	
-| Definition | Code |
-|:---:|:---:|
-| Unknown | 00 |
-| State | 01 |
-| County | 02 |
-| District | 03 |
-| School | 04 |
+## Entity Type
+
+| Code | Entity Type| Definition |
+|:---:|:---:| ----------------|
+| 00 | Unknown |  |
+| 01 | State |  |
+| 02 | County |  |
+| 03 | District | | 
+| 04 | School |  |
+
