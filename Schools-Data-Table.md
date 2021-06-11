@@ -33,18 +33,18 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |  CountyEntityID  | State, County, District, School           | <ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>                    | Double          |
 | DistrictEntityID | State, County, District, School | The registered LEA, district or charter holder Entity ID number                    | Double          |
 |  SchoolEntityID  | State, County, District, School | The registered school Entity ID number – This number should be unique and not duplicated in this column                 | Double         |
-|   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
-|    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts, charter holder districts, and schools                     | Text, 9          |
+|   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public LEA, districts, charter holder districts.                   | Text, 9          |
+|    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public  schools and charter schools                    | Text, 9          |
 |     NCES_DID     |           | The National Center for Education Statistics (NCES) District ID                    | Text, 7          |
 |     NCES_SID     |           | The National Center for Education Statistics (NCES) School ID                     | Text, 12          |
-|     ADEQ_ID      |           |                     | Double          |
+|     ADEQ_ID      |           | Arizona Department of Environmental Quality (ADEQ) School ID                    | Double          |
 |      PreID       |           |                     | Double          |
-|     MAGSCHID     |           |                     | Double         |
-|      MAG_ID      |           |                     | Double          |
-|    CountyName    | State, County, District, School | The name of county in which a district or school is located. - i.e. Maricopa                                                                                              | Text, 25          |
-|   DistrictName   | State, County, District, School | Name of District or charter holder                                                                                        | Text, 100          |
+|     MAGSCHID     |           | Maricopa Association of Governments (MAG) unique school ID                    | Double         |
+|      MAG_ID      |           | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
+|    CountyName    | State, County, District, School | The name of county in which a LEA, district or school is located. - i.e. Maricopa                                                                                              | Text, 25          |
+|   DistrictName   | State, County, District, School | Name of LEA, District or charter holder                                                                                        | Text, 100          |
 |    SchoolName    | State, County, District, School | Name of school                                                                                        | Text, 100          |
-|     ALT_NAME     | State, County, District, School |                     | Text, 100          |
+|     ALT_NAME     | State, County, District, School | Alternative Name of school                    | Text, 100          |
 |   EntityClass    | State, County, District, School          | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul>                    | Text, 25          |
 |    EntityType    | State, County, District, School          | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>                    | Text, 25          |
 |   DistrictType   | State, County, District, School           | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>                    | Text, 25          |
@@ -68,12 +68,12 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     Website      |           | Entity Website                    | Text, 255          |
 |    NCES_LCode    |           | The NCES locale framework number classification                    | Short          |
 |      Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>                    | Text, 25          |
-|      Status      |           |                     | Text, 6          |
-|     ADD_YEAR     |           |                     | Short          |
-|     DEL_YEAR     |           |                     | Short          |
-|    DEL_REASON    |           |                     | Text, 255          |
-|      SOURCE      |           |                     | Text, 50          |
-|      QA_QC       |           |                     | Short          |
-|       Loc        |           |                     | Text, 1          |
-|       lat        |           |                     | Double          |
-|       lon        |           |                     | Double          |
+|      Status      |           | Whether the LEA, District or School is open or closed                    | Text, 6          |
+|     ADD_YEAR     |           | What year the information was added to database                    | Short          |
+|     DEL_YEAR     |           | What year the information was deleted from database                    | Short          |
+|    DEL_REASON    |           | Reason for information being deleted from database                    | Text, 255          |
+|      SOURCE      |           | Where the database information came from                    | Text, 50          |
+|      QA_QC       |           | Date information was quality checked  (XXXX)                 | Short          |
+|       Loc        |           | Whether the site was located (Y/N)                   | Text, 1          |
+|       lat        |           | latitude, decimal degrees                   | Double          |
+|       lon        |           | longitude, decimal degrees                    | Double          |
