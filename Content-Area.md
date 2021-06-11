@@ -1,8 +1,9 @@
 ## Content Area  
 The content area of the assessment
 
-| AzMERIT Assessment | Value | Definition |
+
+| Code | AzMERIT Assessment | Definition |
 |-------|:--------:|-------------------|
-| ELA | 675 | English Language Arts |
-| MATH | 677 | Mathematics |
-| SCI | 679 | Science |
+| 675| ELA | English Language Arts |
+| 677| MATH | Mathematics |
+| 679| SCI | Science |
