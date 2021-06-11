@@ -1,6 +1,6 @@
 ## Entity Type
 
-Defines the type of the overall record.
+Defines the entity type of the overall record.
 
 | Code | Entity Type| Definition |
 |:---:|:---:| ----------------|
