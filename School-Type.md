@@ -1,13 +1,16 @@
-## School Type	
-| Definition | Code |
-|:---:|:---:|
-| Unknown | 00 |
-| Elementary | 01 |
-| Middle | 03 |
-| High School | 04 |
-| All Grades | 05 |
-| CTED | 06 |
-| Distance Learning | 07 |
-| Accommodation | 08 |
-| Alternative | 09 |
-| Vocational/Technical | 10 |
+## School Type
+
+School type identity's grades taught and how or where that education takes place.
+
+| Code| School Type | Definition |
+|:---:|:---:| -------|
+| 00 | Unknown | School type is not known  |
+| 01 | Elementary | A school that provides education for grades kindergarten through middle school grades (K-8) |
+| 03 | Middle | A school intermediate between an elementary school and a high school, typically for students in grades (6-8) |
+| 04 | High School | A school that provides education for grades grades (9-12)  |
+| 05 | All Grades | A school that provides education for all grades kindergarten through high school grades (K-12) |
+| 06 | CTED | career and technical education school |
+| 07 | Distance Learning |  |
+| 08 | Accommodation |  |
+| 09 | Alternative | Education outside of school for children with particular needs. |
+| 10 | Vocational/Technical | A public school that focuses primarily on providing formal preparation for semiskilled, skilled, technical, or professional occupations for high school-age students.  |
