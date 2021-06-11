@@ -17,8 +17,8 @@
 ### Reference
 
 - [[County Entity ID Dictionary]]
-- [[Entity Type]]
 - [[Entity Class]]
+- [[Entity Type]]
 - [[District Type]]
 - [[School Type]]
 - [[Model]]
