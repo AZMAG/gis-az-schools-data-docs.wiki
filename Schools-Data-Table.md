@@ -35,12 +35,12 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |  SchoolEntityID  | State, County, District, School | The unique identifying number given to the registered School or Charter School – This number should be unique and not duplicated in this column                 | Double         |
 |   DistrictCTDS   | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public LEA, districts, charter holder districts.                   | Text, 9          |
 |    SchoolCTDS    | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public  schools and charter schools                    | Text, 9          |
-|     NCES_DID     |           | The unique identifying number given to the LEA, District or Charter Holder by the National Center for Education Statistics (NCES) - District ID                    | Text, 7          |
-|     NCES_SID     |           | The unique identifying number given to the School or Charter School by the National Center for Education Statistics (NCES) - School ID                     | Text, 12          |
-|     ADEQ_ID      |           | The unique identifying number given to the educational site by the Arizona Department of Environmental Quality (ADEQ)                    | Double          |
-|      PreID       |           |                     | Double          |
-|     MAGSCHID     |           | Maricopa Association of Governments (MAG) unique school ID                    | Double         |
-|      MAG_ID      |           | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
+|     NCES_DID     | State, County, District, School          | The unique identifying number given to the LEA, District or Charter Holder by the National Center for Education Statistics (NCES) - District ID                    | Text, 7          |
+|     NCES_SID     | State, County, District, School          | The unique identifying number given to the School or Charter School by the National Center for Education Statistics (NCES) - School ID                     | Text, 12          |
+|     ADEQ_ID      | State, County, District, School          | The unique identifying number given to the educational site by the Arizona Department of Environmental Quality (ADEQ)                    | Double          |
+|      PreID       | State, County, District, School          | The unique identifying number given to a preschool site.                    | Double          |
+|     MAGSCHID     | State, County, District, School          | Maricopa Association of Governments (MAG) unique school ID                    | Double         |
+|      MAG_ID      | State, County, District, School          | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
 |    CountyName    | State, County, District, School | The name of county in which a LEA, district or school is located. - i.e. Maricopa                                                                                              | Text, 25          |
 |   DistrictName   | State, County, District, School | Name of LEA, District or charter holder                                                                                        | Text, 100          |
 |    SchoolName    | State, County, District, School | Name of school                                                                                        | Text, 100          |
