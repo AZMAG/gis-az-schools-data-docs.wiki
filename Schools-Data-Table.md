@@ -49,7 +49,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |    EntityType    | State, County, District, School          | Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type)                 | Text, 25          |
 |   DistrictType   | State, County, District, School           | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)                 | Text, 25          |
 |    SchoolType    | State, County, District, School          | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul> [School Type](School-Type)                    | Text, 25          |
-|      Model       |    School       | What ADE A-F Letter grade model is used to determine schools letter grade.  [Model](Model)                 | Text, 15          |
+|      Model       |    School       | What ADE A-F Letter grade model is used to determine schools letter grade.\  [Model](Model)                 | Text, 15          |
 |     PAddress     |           | The physical location address where the school is located - i.e. 302 N 1st Ave                    | Text, 75          |
 |      PCity       |           | The physical city where the school is located – i.e. Phoenix                    | Text, 50          |
 |      PState      |           | The physical state where the school is located – i.e. AZ                    | Text, 2          |
