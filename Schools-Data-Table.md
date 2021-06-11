@@ -73,7 +73,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     DEL_YEAR     |           | What year the information was deleted from database                    | Short          |
 |    DEL_REASON    |           | Reason for information being deleted from database                    | Text, 255          |
 |      SOURCE      |           | Where the database information came from                    | Text, 50          |
-|      QA_QC       |           | Date information was quality checked  (XXXX)                 | Short          |
-|       Loc        |           | Whether the site was located (Y/N)                   | Text, 1          |
+|      QA_QC       |           | Date information was quality checked, (XXXX)                 | Short          |
+|       Loc        |           | Whether the site was located, (Y/N)                   | Text, 1          |
 |       lat        |           | latitude, decimal degrees                   | Double          |
 |       lon        |           | longitude, decimal degrees                    | Double          |
