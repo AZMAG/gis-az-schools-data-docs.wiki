@@ -8,16 +8,18 @@
 # Arizona Schools Data Table
 
 ## Tags
-`points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona`
+`points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, secondary school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona`
 
 ## Summary
-The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
+Point locations and basic information for preschools, K-12 schools, and district offices in the state Arizona.  The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
 
 ## Description
-This data set is a general reference for schools or "learning sites" in Arizona. It represents schools from the AZ Department of Education, both public schools and charter schools.
+MAG develops annually updated point locations and basic information for preschools, K-12 schools, and district offices in the state Arizona.  The dataset includes public and private PreK-12 school locations.  While some preschools are included, this is not a comprehensive statewide dataset for preschools.  The dataset was built in collaboration with Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG).  The dataset is a general reference for schools or "learning sites" in the state of Arizona.
 
-* [NCES](https://nces.ed.gov/ccd/schoolsearch/)
+* [NCES School Search](https://nces.ed.gov/ccd/schoolsearch/)
 * [ADE School Finance](http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx)
+* [ADE School Search](http://www.ade.az.gov/edd/)
+* [ADE School Download](http://www.ade.az.gov/wizard/)
 
 ## Credits
 Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG)
