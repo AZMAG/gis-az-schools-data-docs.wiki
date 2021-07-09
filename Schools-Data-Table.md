@@ -21,6 +21,10 @@ MAG develops annually updated point locations and basic information for preschoo
 * [ADE School Search](http://www.ade.az.gov/edd/)
 * [ADE School Download](http://www.ade.az.gov/wizard/)
 
+#### Process to get current list of ADE Schools from AZ Schools Report Cards page
+* use this URL [https://azreportcards.azed.gov/api/Entity/GetEntityList?fiscalYear=xxxx](https://azreportcards.azed.gov/api/Entity/GetEntityList?fiscalYear=2020)
+* change Fiscal Year to desiered year [fiscalYear=xxxx] - ex: 2020
+
 ## Credits
 Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG)
 
