@@ -1,4 +1,3 @@
-## County Entity ID	
 | GEOID | | EntityID | County Name |
 |:---:|:---:|:----:|----------|
 | 04000 | 000 | -1  | Arizona |
