@@ -16,7 +16,7 @@
 
 ### Reference
 
-- [[County Entity ID Dictionary]]
+- [[County EntityID]]
 - [[Entity Class]]
 - [[Entity Type]]
 - [[District Type]]
