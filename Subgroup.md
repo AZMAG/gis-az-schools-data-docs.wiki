@@ -20,5 +20,5 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Homeless** | **E** | 14 | Homeless = Students identified as having a Homeless student   need              |
 | **Free Lunch** | **F** | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch, Also listed as Income Eligibility 1     |
 | **Reduced Lunch** | **R** | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch, Also listed as Income Eligibility 2           |
-| **Military** | **MI** | 17 | Military - Active Duty military family|
+| **Military** | **MI** | 17 | Military - Students who have/had at least one parent serving in the military during the School Year |
 | **Foster Care** | **FC** | 18 | Students in foster care|
