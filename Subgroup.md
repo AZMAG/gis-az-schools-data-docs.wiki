@@ -21,4 +21,4 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Free Lunch** | **F** | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch, Also listed as Income Eligibility 1     |
 | **Reduced Lunch** | **R** | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch, Also listed as Income Eligibility 2           |
 | **Military** | **MI** | 17 | Military - Students who have/had at least one parent serving in the military during the School Year |
-| **Foster Care** | **FC** | 18 | Students in foster care|
+| **Foster Care** | **FC** | 18 | Students in foster care |
