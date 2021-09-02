@@ -37,3 +37,4 @@
 | **Geometry**     | 10| Geometry   | 9           |  AzMERIT end of course Geometry     | 
 | **Grade 11**     | 11| MATH ACT   | 12           |  ACT Test for State Assessment     | 
 | **Grade 11**     | 11| MATH SAT   | 14           |  SAT Test for State Assessment     | 
+| **Grade 10**     | 10| MATH Grade 10   | 15           |  MATH Grade 10 Assessment     | 
