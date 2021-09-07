@@ -18,8 +18,8 @@ ADE | ADE Code | MAG | MAG Code | Definition |
 **Students with Disabilities** | **S** | **SPED** | 12 | Students with Disabilities = Students with a disability |
 **Limited English Proficient** | **L** | **ELL** | 13 | Limited English Proficient = Students identified as English language learners |
 **Homeless** | **E** | **Homeless**  | 14 | Homeless = Students identified as having a Homeless student need |
-**Free Lunch** | **F** | **Free Lunch**  | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch, Also listed as Income Eligibility 1     |
-**Reduced Lunch** | **R** | **Reduced Lunch**  | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch, Also listed as Income Eligibility 2           |
+**Economically Disadvantaged 1** | **F** | **Free Lunch**  | 15 | Free Lunch = Economically Disadvantaged students qualified for Free lunch, Also listed as Income Eligibility 1     |
+**Economically Disadvantaged 2** | **R** | **Reduced Lunch**  | 16 | Reduced Lunch = Economically Disadvantaged students qualified for Reduced lunch, Also listed as Income Eligibility 2           |
 **Military** | **MI** | **Military**  | 17 | Military - Students who have/had at least one parent serving in the military during the School Year |
 **Foster Care**  | **FC** | **Foster Care** | 18 | Students in foster care |
 **English Learner Cohort** | **EC** | **ELL Cohort** | 19 | Student was previously identified as an English Learner at any point after their first enrollment in school |
