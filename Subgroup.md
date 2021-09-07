@@ -2,7 +2,7 @@
 Drill down of subgroups of students, based on data from SAIS. Groups reported are:  
 
 ADE | ADE Code | MAG | MAG Code | Definition |
---- |--------- |:---:|:--------:|------------|
+--- |:---------: |---|:--------:|------------|
 **All Students** | **X** | **All Students** | 0 | All students = Includes all students with no subgroup breakdown |
 **Male** | **M** | **Male** | 1 | Students who reported Male as their gender |
 **Female** | **F** | **Female**  | 2 | Students who reported Female as their gender |
