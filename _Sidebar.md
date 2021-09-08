@@ -11,7 +11,7 @@
 
 - [[Schools Data Table]]
 - [[Schools Data Schema]]
-- [[FRL Master]]
+- [[FRL Data Schema]]
 - [[Title I Master]]
 
 ### Reference
