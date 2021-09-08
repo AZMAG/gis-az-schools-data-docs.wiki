@@ -1,6 +1,6 @@
 ### The unique identifying number given to the county.
 
-| GEOID | | EntityID | County Name |
+| GEOID | | EntityID | County |
 |:---:|:---:|:----:|----------|
 | 04000 | 000 | -1  | Arizona |
 | 04001 | 001 | 338 | Apache |
