@@ -49,8 +49,8 @@ Published FRL Percentage | FRL | School | Percent of free and reduced students i
 **Fiscal Year** | **FRL Percentage**
 :---: | :---:
 2021 | -
-2020 | -
-2019 | -
+2020 | 55%
+2019 | 56%
 2018 | 57%
 2017 | 57%
 2016 | 58%
