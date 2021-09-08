@@ -44,3 +44,20 @@ Program Participation | ProgramPart | School | Regulations for provisions determ
 Enrollment | Enrollment | School | School student enrollment | Double
 Published FRL Percentage | FRL | School | Percent of free and reduced students identified in the school | Text, 10
 -| PCT\_FRL | School | Percent of free and reduced students identified in the school | Double
+
+### State Average Free & Reduced Lunch Participation
+**Fiscal Year** | **FRL Percentage**
+:---: | :---:
+2021 | -
+2020 | -
+2019 | -
+2018 | 57%
+2017 | 57%
+2016 | 58%
+2015 | 58%
+2014 | 58%
+2013 | 58%
+2012 | 57%
+2011 | 57%
+2010 | 55%
+2009 | 55%
