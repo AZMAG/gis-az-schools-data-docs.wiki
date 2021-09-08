@@ -1,3 +1,5 @@
+### The unique identifying number given to the county.
+
 | GEOID | | EntityID | County Name |
 |:---:|:---:|:----:|----------|
 | 04000 | 000 | -1  | Arizona |
