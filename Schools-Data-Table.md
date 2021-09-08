@@ -5,9 +5,9 @@
   </div>
 </div>
 
-# Arizona Schools Data Table
+## Arizona Schools Data Table
 
-## Tags
+### Tags
 `points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, secondary school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona`
 
 ## Summary
