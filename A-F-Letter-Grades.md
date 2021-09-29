@@ -1,7 +1,25 @@
-# ADE A-F Letter Grades
+## ADE A-F Letter Grades Data Schema
 
-## Arizona A-F Accountability System
+### Tags
+`letter grades, achievement profile, A-F, proficiency, academic growth, indicators, school, K-12, education, students, state, county, district, LEA, school, ADE, statewide, Arizona`
+
+### Summary
+  The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
+
+### Description
 The A-F Accountability System is designed to empower schools to achieve and increase student success in Arizona. It provides schools with feedback on what areas they are excelling and in what areas they may need to focus on. It is a tool to help schools improve, parents to better understand what school is  best for their child with empowering quantitative information when making school choices, and to help the state, policy makers and community leaders identify which schools are in need of support and how to better prioritize resources.
+
+
+### Data Suppression
+None
+
+### Credits
+* Arizona Department of Education (ADE)
+* Maricopa Association of Governments (MAG) and the MAG member agencies 
+
+### Use Limitations
+Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use
+
 
 | Letter Grade | Level of Performance | Descriptor |
 | :---------: | :-------------: | ------- |
