@@ -39,11 +39,14 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 | :---: | :---: | --- | --- | :---:
 | Year | FY | School | Fiscal year of student count | Short Integer
+| - | SchoolYear | School | School years of student count | Text, 9
+| - | EntityID | School | Fiscal year of student count | Double
+| - | CountyEntityID | School | Fiscal year of student count | Double
 | LEA Entity ID | DistrictEntityID | School | The registered district or charter holder Entity ID number | Double
-| District CTDS | DistrictCTDS | School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
-| LEA Name | DistrictName | School | Name of District or charter holder | Text, 100
 | School Entity ID | SchoolEntityID | School | The registered school Entity ID number | Double
+| District CTDS | DistrictCTDS | School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
 | School CTDS | SchoolCTDS | School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
-| School Name | SchoolName | School | Name of school | Text, 100
 | County | CountyName | School | Name of County i.e. Maricopa | Text, 25
+| LEA Name | DistrictName | School | Name of District or charter holder | Text, 100
+| School Name | SchoolName | School | Name of school | Text, 100
 | TitleI | TitleI | School | Indicates whether a school is considered Title I <ul><li>Y</li><li>N</li></ul>| Text, 1
