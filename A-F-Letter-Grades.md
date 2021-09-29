@@ -48,7 +48,7 @@ Model | Model | School | What type of school model:<ul><li>K-8</li><li>9-12</li>
 Total Percentage Earned| PCT_Earned | School | | Double
 Letter Grade | LetterGrade | School | Letter Grades:<ul><li>A = Excellent</li><li>B = Highly Performing</li><li>C = Performing</li><li>D = Minimally Performing</li><li>F = Failing</li><li>UR = Under Review</li><li>NR = Not Rated</li></ul>| Text, 2
 
-
+### Letter Grades Performance Descriptors
 | Letter Grade | Level of Performance | Descriptor |
 | :---------: | :-------------: | ------- |
 | A | Excellent | “A” schools may not meet each of these descriptors <ul><li>Distinguished performance on the statewide assessment.</li><li>Significant student growth.</li><li>High 4 year graduation rates.</li><li>Students are on track to proficiency.</li><li>Overall performance is significantly higher than state average.</li></ul>
