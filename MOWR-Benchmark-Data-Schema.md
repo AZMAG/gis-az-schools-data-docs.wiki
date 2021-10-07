@@ -54,6 +54,6 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | CalendarLabel          | The tri-annual window designation for assessment data submittal from ADE the long version which can vary. | Text, 75  |
 | Calendar               | The tri-annual window designation for assessment data submittal.  <ul><li>Window 1</li><li>Window 2</li><li>Window 3</li></ul>                                          | Text, 12  |
 | Quarter                | The tri-annual definition for assessment data submittal.  <ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                                                 | Text, 10  |
-| AT_BENCHMARK           |                                                                                                           | Double    |
-| APPR_BENCHMARK         |                                                                                                           | Double    |
-| AT_RISK_BENCHMARK      |                                                                                                           | Double    |
+| AT_BENCHMARK           | Overall likelihood of achieving subsequent early literacy goals: 80% to 90%                               | Double    |
+| APPR_BENCHMARK         | Overall likelihood of achieving subsequent early literacy goals: 40% to 60%                               | Double    |
+| AT_RISK_BENCHMARK      | Overall likelihood of achieving subsequent early literacy goals: 10% to 20%                               | Double    |
