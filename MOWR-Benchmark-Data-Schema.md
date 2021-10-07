@@ -53,7 +53,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | GradeName              | Text grade level type long version - i.e. "1st Grade"                                                     | Text, 12  |
 | CalendarLabel          | The tri-annual window designation for assessment data submittal from ADE the long version which can vary. | Text, 75  |
 | Calendar               | The tri-annual window designation for assessment data submittal.  <ul><li>Window 1</li><li>Window 2</li><li>Window 3</li></ul>                                          | Text, 12  |
-| Quarter                | The tri-annual definition for assessment data submittal.  <ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                                                 | Text, 10  |
+| Quarter                | The tri-annual definition for assessment data submittal.  <ul><li>Window 1 = Fall</li><li>Window 2 = Winter</li><li>Window 3 = Spring</li></ul>                                                 | Text, 10  |
 | TOTAL_TESTED           | The number of students tested calculated by adding (AT_BENCHMARK + APPR_BENCHMARK + AT_RISK_BENCHMARK)    | Double    |
 | AT_BENCHMARK           | Overall likelihood of achieving subsequent early literacy goals: 80% to 90%                               | Double    |
 | APPR_BENCHMARK         | Overall likelihood of achieving subsequent early literacy goals: 40% to 60%                               | Double    |
