@@ -34,9 +34,10 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |:----------------------:|-----------------------------------------------------------------------------------------------------------|-----------|
 | FiscalYear             | Fiscal year of student information                                                                        | Short     |
 | SchoolYear             | School year of student information -i.e. 2018-2019                                                        | Double    |
-| CountyEntityID         | The registered County Entity ID number  </>[County EntityID](County-EntityID-Data-Dictionary)                | Double    |
-| DistrictEntityID       | The registered district or charter holder Entity ID number                                                | Double    |
-| SchoolEntityID         | The registered school Entity ID number                                                                    | Double    |
+| EntityID               | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>             | Double    |
+| CountyEntityID         | <p>The unique identifying number given to the County</p>  [County EntityID](County-EntityID-Data-Dictionary) | Double    |
+| DistrictEntityID       | The unique identifying number given to the registered LEA, District or Charter Holder                     | Double    |
+| SchoolEntityID         | The unique identifying number given to the registered School or Charter School                            | Double    |
 | CountyName             | The name of county in which a LEA, district or school is located. - i.e. Maricopa                         | Text, 25  |
 | DistrictName           | Name of LEA, District or charter holder                                                                   | Text, 100 |
 | SchoolName             | Name of school                                                                                            | Text, 100 |
