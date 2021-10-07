@@ -30,17 +30,29 @@ For more information:  https://www.azed.gov/mowr
 Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use of the data, see Arizona Revised Statutes section 39-121.03.
 
 ### Data Schema
-**ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
-:---: | --- | :---: | --- | :---:
-Year | FY | School | Fiscal year of student count | Short Integer
-LEA Entity ID | DistrictEntityID | School | The registered district or charter holder Entity ID number | Double
-District CTDS | DistrictCTDS | School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
-LEA Name | DistrictName | School | Name of District or charter holder | Text, 100
-School Entity ID | SchoolEntityID | School | The registered school Entity ID number | Double
-School CTDS | SchoolCTDS | School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
-School Name | SchoolName | School | Name of school | Text, 100
-County | CountyName | School | Name of County i.e. Maricopa | Text, 25
-Program Participation | ProgramPart | School | Regulations for provisions determining eligibility for free and reduced meals in schools | Text, 75
-Enrollment | Enrollment | School | School student enrollment | Double
-Published FRL Percentage | FRL | School | Percent of free and reduced students identified in the school | Text, 10
--| PCT\_FRL | School | Percent of free and reduced students identified in the school | Double
+|       Field Name       | Definition & Values                                                                                       | Data Type |
+|:----------------------:|-----------------------------------------------------------------------------------------------------------|-----------|
+| FiscalYear             | Fiscal year of student information                                                                        | Short     |
+| SchoolYear             | School year of student information -i.e. 2018-2019                                                        | Double    |
+| CountyEntityID         | The registered County Entity ID number  [County EntityID](County-EntityID-Data-Dictionary)                | Double    |
+| DistrictEntityID       | The registered district or charter holder Entity ID number                                                | Double    |
+| SchoolEntityID         | The registered school Entity ID number                                                                    | Double    |
+| CountyName             | The name of county in which a LEA, district or school is located. - i.e. Maricopa                         | Text, 25  |
+| DistrictName           | Name of LEA, District or charter holder                                                                   | Text, 100 |
+| SchoolName             | Name of school                                                                                            | Text, 100 |
+| DataSource             | Where the data originated                                                                                 | Text, 25  |
+| ReportType             | Whether the record is for a LEA or School                                                                 | Text, 3   |
+| Instrument             |                                                                                                           | Text, 75  |
+| AssessmentTool         | The name of the program used for literacy assessment.                                                     | Text, 75  |
+| SubmissionID           | Test ID for school and calendar                                                                           | Double    |
+| LEASubmissionStatus    |                                                                                                           | Text, 50  |
+| SchoolSubmissionStatus |                                                                                                           | Text, 50  |
+| Grade                  | Text grade level type short version - i.e. "G1"                                                           | Text, 3   |
+| GradeID                | Numerical ID for grade level type                                                                         | Short     |
+| GradeName              | Text grade level type long version - i.e. "1st Grade"                                                     | Text, 12  |
+| CalendarLabel          | The tri-annual window designation for assessment data submittal from ADE the long version which can vary. | Text, 75  |
+| Calendar               | The tri-annual window designation for assessment data submittal.                                          | Text, 12  |
+| Quarter                | The tri-annual definition for assessment data submittal.                                                  | Text, 10  |
+| AT_BENCHMARK           |                                                                                                           | Double    |
+| APPR_BENCHMARK         |                                                                                                           | Double    |
+| AT_RISK_BENCHMARK      |                                                                                                           | Double    |
