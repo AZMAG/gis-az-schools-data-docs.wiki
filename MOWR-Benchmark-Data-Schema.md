@@ -34,8 +34,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |:----------------------:|-----------------------------------------------------------------------------------------------------------|-----------|
 | FiscalYear             | Fiscal year of student information                                                                        | Short     |
 | SchoolYear             | School year of student information -i.e. 2018-2019                                                        | Double    |
-| CountyEntityID         | The registered County Entity ID number  
-[County EntityID](County-EntityID-Data-Dictionary)                | Double    |
+| CountyEntityID         | The registered County Entity ID number  [County EntityID](County-EntityID-Data-Dictionary)                | Double    |
 | DistrictEntityID       | The registered district or charter holder Entity ID number                                                | Double    |
 | SchoolEntityID         | The registered school Entity ID number                                                                    | Double    |
 | CountyName             | The name of county in which a LEA, district or school is located. - i.e. Maricopa                         | Text, 25  |
@@ -52,10 +51,8 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | GradeID                | Numerical ID for grade level type                                                                         | Short     |
 | GradeName              | Text grade level type long version - i.e. "1st Grade"                                                     | Text, 12  |
 | CalendarLabel          | The tri-annual window designation for assessment data submittal from ADE the long version which can vary. | Text, 75  |
-| Calendar               | The tri-annual window designation for assessment data submittal.
-<ul><li>Window 1</li><li>Window 2</li><li>Window 3</li></ul>                                          | Text, 12  |
-| Quarter                | The tri-annual definition for assessment data submittal. 
-<ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                                                 | Text, 10  |
+| Calendar               | The tri-annual window designation for assessment data submittal.  <ul><li>Window 1</li><li>Window 2</li><li>Window 3</li></ul>                                          | Text, 12  |
+| Quarter                | The tri-annual definition for assessment data submittal.  <ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                                                 | Text, 10  |
 | AT_BENCHMARK           |                                                                                                           | Double    |
 | APPR_BENCHMARK         |                                                                                                           | Double    |
 | AT_RISK_BENCHMARK      |                                                                                                           | Double    |
