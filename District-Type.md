@@ -16,3 +16,4 @@ A District is a unit for administration of a school system comprising often comp
 | 09 | Alternative |  |
 | 10 | Vocational/Technical | All schools in which students are taught the skills needed to perform a particular job |
 | 11 | CTED | |
+| 12 | Child Care | |
