@@ -15,3 +15,4 @@ School type identity's grades taught and how or where that education takes place
 | 09 | Alternative | Education outside of school for children with particular needs. |
 | 10 | Vocational/Technical | A public school that focuses primarily on providing formal preparation for semiskilled, skilled, technical, or professional occupations for high school-age students.  |
 | 11 | Online | |
+| 12 | Residential | |
