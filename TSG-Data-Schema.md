@@ -1,4 +1,10 @@
-#TEST
+# Teaching Strategies GOLD (TSG)
+
+Teaching Strategies GOLD is a ongoing observational system for assessing children from birth through kindergarten.  It helps teachers to observe children in the context of every day experiences, which is an effective way to learn what they know and can do. TSG is based on 38 objectives for development and learning that include predictors of school success and are based on school readiness standards.  The objectives are aligned with the Common Core State Standards, state early learning guidelines, and the Head Start Child Development and Early Learning Framework. Teachers use these objectives to focus their observations as they gather information to make informed classroom decisions.
+
+There are 38 objectives in the TSG assessment that cover 10 areas of development and learning.  They include broad developmental areas content areas, and English language acquisition.  The MapLIT application is only focused on some of these objectives.
+
+* Data comes from Teaching Strategies GOLD Snapshot Reports
 
 | Objective | Definition                                                                             |
 |-----------|----------------------------------------------------------------------------------------|
@@ -38,3 +44,8 @@
 | SEO 2d    | Makes friends by Class                                                                 |
 | SEO 3a    | Balances needs and rights of self and others by Class                                  |
 | SEO 3b    | Solves social problems by Class                                                        |
+
+### Data
+* Scores are percentages
+* Scores equal to (-1) signify a redaction of data
+* Scores equal to (-9) signify missing or null data
