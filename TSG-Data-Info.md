@@ -7,7 +7,7 @@ There are 38 objectives in the TSG assessment that cover 10 areas of development
 * Data comes from Teaching Strategies GOLD Snapshot Reports
 
 | Area             | Objective | Definition                                                                             |
-|------------------|-----------|----------------------------------------------------------------------------------------|
+|------------------|:---------:|----------------------------------------------------------------------------------------|
 | Language         | 8         | Listens to and understands increasingly complex language by Site                       |
 | Language         | 8a        | Comprehends language by Site                                                           |
 | Language         | 8b        | Follows directions by Site                                                             |
