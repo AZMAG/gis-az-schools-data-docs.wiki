@@ -12,12 +12,12 @@
 | Entity ID        | OrigEntityID    | The original Entity ID provided by ADE, may not be provided.                    | Double    |
 | -                | EntityType      | Site Entity Type <br /> see reference document for key - [Entity Type](Entity-Type)| Text, 25  |
 | Site Name        | SiteName        | Name of Pre K site  | Text, 100 |
-| Below Count      | Below_CNT       |                     | Double    |
-| Below %          | Below_PCT       |                     | Double    |
-| Below Mean       | Below_Mean      |                     | Double    |
-| Meeting Count    | Meeting_CNT     |                     | Double    |
-| Meeting %        | Meeting_PCT     |                     | Double    |
-| Meeting Mean     | Meeting_Mean    |                     | Double    |
-| Exceeding Count  | Exceeding_CNT   |                     | Double    |
-| Exceeding %      | Exceeding_PCT   |                     | Double    |
-| Exceeding Mean   | Exceeding_Mean  |                     | Double    |
+| Below Count      | Below_CNT       | Count of students below program expectations.                    | Double    |
+| Below %          | Below_PCT       | Percent of students below program expectations.                    | Double    |
+| Below Mean       | Below_Mean      | Mean of students below program expectations.                    | Double    |
+| Meeting Count    | Meeting_CNT     | Count of students meeting program expectations.                    | Double    |
+| Meeting %        | Meeting_PCT     | Percent of students meeting program expectations.                    | Double    |
+| Meeting Mean     | Meeting_Mean    | Mean of students meeting program expectations.                    | Double    |
+| Exceeding Count  | Exceeding_CNT   | Count of students exceeding program expectations.                     | Double    |
+| Exceeding %      | Exceeding_PCT   | Percent of students exceeding program expectations.                     | Double    |
+| Exceeding Mean   | Exceeding_Mean  | Mean of students exceeding program expectations.                    | Double    |
