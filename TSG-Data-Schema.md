@@ -26,7 +26,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 
 ### Data Schema
 | **ADE Column Name**  | **MAG Column Name** | **Definition &amp; Values** | **Data Type** |
-|:----------------:|:---------------:|---------------------|:---------:|
+|----------------|---------------|---------------------|:---------:|
 | Excel Row Number | OrigOBJID       | The original Excel row number used for reference                    | Double    |
 | -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
