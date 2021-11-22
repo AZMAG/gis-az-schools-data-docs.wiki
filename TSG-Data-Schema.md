@@ -5,7 +5,7 @@
 | Excel Row Number | OrigOBJID       | The original Excel row number used for reference                    | Double    |
 | -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
-| -                | GradeLevel      | Grade level of students tested - i.e. [ 3yo, 4yo, All ] | Text, 3 |
+| -                | GradeLevel      | Grade level of students tested <ul><li>3yo</li><li>4yo</li><li>All</li></ul> | Text, 3 |
 | -                | Quarter         | The quarter where the testing was conducted.  <ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                    | Text, 6   |
 | -                | Area            | The area of assessment. <ul><li>Language</li><li>Literacy</li><li>Social-Emotional</li></ul>                    | Text, 20  |
 | -                | Objective       | The learning objective for area of assessment. - i.e. [8a, 10b, Language ]<br /> see reference document for key - [TSG Data Info](TSG-Data-Info)                  | Text, 10   |
