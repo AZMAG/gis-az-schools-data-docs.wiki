@@ -9,7 +9,7 @@
 | -                | Area            | The area of assessment. <ul><li>Language</li><li>Literacy</li><li>Social-Emotional</li></ul>                    | Text, 20  |
 | -                | Objective       | The learning objective for area of assessment. - i.e. [8a, 10b, Language ]<br /> see reference document for key - [TSG Data Info](TSG-Data-Info)                  | Text, 10   |
 | -                | EntityID        | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
-| Entity ID        | OrigEntityID    |                     | Double    |
+| Entity ID        | OrigEntityID    | The original Entity ID provided by ADE, may not be provided.                    | Double    |
 | -                | EntityType      | Site Entity Type <br /> see reference document for key - [Entity Type](Entity-Type)| Text, 25  |
 | Site Name        | SiteName        | Name of Pre K site  | Text, 100 |
 | Below Count      | Below_CNT       |                     | Double    |
