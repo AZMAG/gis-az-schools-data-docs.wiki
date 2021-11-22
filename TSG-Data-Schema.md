@@ -1,7 +1,32 @@
 # TSG Data Schema
 
-| ADE Column Name  | MAG Column Name | Definition & Values | Data Type |
-|------------------|-----------------|---------------------|-----------|
+### Tags
+`preschool, early learning, early childhood, TSG, assessment, literacy, language, schools, education, students, ADE, Arizona`
+
+### Summary
+The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
+
+
+### Description
+Teaching Strategies GOLD is a ongoing observational system for assessing children from birth through kindergarten. It helps teachers to observe children in the context of every day experiences, which is an effective way to learn what they know and can do. TSG is based on 38 objectives for development and learning that include predictors of school success and are based on school readiness standards. The objectives are aligned with the Common Core State Standards, state early learning guidelines, and the Head Start Child Development and Early Learning Framework. Teachers use these objectives to focus their observations as they gather information to make informed classroom decisions.
+
+There are 38 objectives in the TSG assessment that cover 10 areas of development and learning. They include broad developmental areas content areas, and English language acquisition. The MapLIT application is only focused on some of these objectives.
+
+Data comes from Teaching Strategies GOLD Snapshot Reports
+ 
+### Data Suppression
+
+
+### Credits
+* Arizona Department of Education
+* Maricopa Association of Governments (MAG) and the MAG member agencies 
+
+### Use Limitations
+Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use of the data, see Arizona Revised Statutes section 39-121.03.
+
+### Data Schema
+| **ADE Column Name**  | **MAG Column Name** | **Definition &amp; Values** | **Data Type** |
+|:----------------:|:---------------:|---------------------|:---------:|
 | Excel Row Number | OrigOBJID       | The original Excel row number used for reference                    | Double    |
 | -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
