@@ -7,7 +7,7 @@
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
 | -                | Quarter         | The quarter where the testing was conducted.  <ul><li>Fall</li><li>Winter</li><li>Spring</li></ul>                    | Text, 6   |
 | -                | Area            | The area of assessment. <ul><li>Language</li><li>Literacy</li><li>Social-Emotional</li></ul>                    | Text, 20  |
-| -                | Objective       | The learning objective for area of assessment. - i.e. 8a, 10b, Language                    | Text, 10   |
+| -                | Objective       | The learning objective for area of assessment. - i.e. [8a, 10b, Language ]<br /> see reference document for key - [TSG Data Info](TSG-Data-Info)                  | Text, 10   |
 | -                | EntityID        | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
 | Entity ID        | OrigEntityID    |                     | Double    |
 | -                | EntityType      | Site Entity Type <br /> see reference document for key - [Entity Type](Entity-Type)| Text, 25  |
