@@ -1,16 +1,19 @@
-# TSG Data Schema
+# Teaching Strategies GOLD (TSG) Data Schema
 
 ### Tags
 `preschool, early learning, early childhood, TSG, assessment, literacy, language, schools, education, students, ADE, Arizona`
 
 ### Summary
-The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
-
+Arizona's state-approved ongoing progress monitoring tool for preschool is Teaching Strategies GOLD (TSG). Data collected through the use of this valid and reliable assessment tool helps to inform instruction and lesson planning as well as provides information routinely to address individual needs of children. This information assists educators in identifying where a child is at in relation to their optimal development. Arizona assesses its progress towards identifying the school readiness of children through the use of TSG.  The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
 
 ### Description
 Teaching Strategies GOLD is a ongoing observational system for assessing children from birth through kindergarten. It helps teachers to observe children in the context of every day experiences, which is an effective way to learn what they know and can do. TSG is based on 38 objectives for development and learning that include predictors of school success and are based on school readiness standards. The objectives are aligned with the Common Core State Standards, state early learning guidelines, and the Head Start Child Development and Early Learning Framework. Teachers use these objectives to focus their observations as they gather information to make informed classroom decisions.
 
-There are 38 objectives in the TSG assessment that cover 10 areas of development and learning. They include broad developmental areas content areas, and English language acquisition. The MapLIT application is only focused on some of these objectives.
+The Arizona Department of Education (ADE), Early Childhood Education (ECE) Unit uses child outcome data in TSG to submit its Annual Performance Report (APR) to the Office of Special Education Programs (OSEP). By reviewing trend level data, ADE ECE makes statewide decisions on professional development and identifies supports needed throughout Arizona.
+
+There are 38 objectives in the TSG assessment that cover 10 areas of development and learning. They include broad developmental areas content areas, and English language acquisition. 
+
+The MapLIT application is only focused on some of these objectives.
 
 Data comes from Teaching Strategies GOLD Snapshot Reports
  
