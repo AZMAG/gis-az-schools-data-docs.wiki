@@ -11,6 +11,8 @@ Teaching Strategies GOLD is a ongoing observational system for assessing childre
 
 The Arizona Department of Education (ADE), Early Childhood Education (ECE) Unit uses child outcome data in TSG to submit its Annual Performance Report (APR) to the Office of Special Education Programs (OSEP). By reviewing trend level data, ADE ECE makes statewide decisions on professional development and identifies supports needed throughout Arizona.
 
+[ADE-ECE: Teaching Strategies Gold](https://www.azed.gov/ece/teaching-strategies-gold)
+
 There are 38 objectives in the TSG assessment that cover 10 areas of development and learning. They include broad developmental areas content areas, and English language acquisition. 
 
 The MapLIT application is only focused on some of these objectives.
