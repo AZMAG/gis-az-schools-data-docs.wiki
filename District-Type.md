@@ -4,7 +4,7 @@ A District is a unit for administration of a school system comprising often comp
 
 | Code | District Type | Definition |
 |:---:|:---:| ---------|
-| 00 | Unknown | The district type is not known  |
+| 00 | All | All school district types  |
 | 01 | Unified | A unified school district is a school district which includes both elementary school (kindergarten through middle school or junior high) and secondary (grades 9–12) under the same district control. |
 | 02 | Elementary | A elementary or primary school district is a school district which includes only elementary school (kindergarten through middle school or junior high) under the same district control. |
 | 03 | Secondary | A secondary school district is a school district which includes only secondary or high school (grades 9–12) under the same district control. |
@@ -17,3 +17,4 @@ A District is a unit for administration of a school system comprising often comp
 | 10 | Vocational/Technical | All schools in which students are taught the skills needed to perform a particular job |
 | 11 | CTED | |
 | 12 | Child Care | |
+| 99 | Unknown | The district type is not known  |
