@@ -31,6 +31,7 @@ _An additional racial category “Native Hawaiian or Other Pacific Islander” h
 _Students now may be reported in more than one racial category. Multi-racial students who are not Hispanic are now counted in a separate multi-racial group._
 
 This data is what is available from ADE’s website for public download.  This is the data currently being utilized.
+
 [Enrollment Data Download Location](https://www.azed.gov/accountability-research/data/) - ADE Accountability & Research
 
 This data set features historical data from the 2010-2011 school year to the present. 
