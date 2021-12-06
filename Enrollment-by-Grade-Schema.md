@@ -58,7 +58,7 @@ School Entity ID | SchoolEntityID | State, County, District, School | The regist
 | County | CountyName | State, County | Name of County | Text, 25
 | | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li><li>Unknown</li></ul>  [Entity Class](Entity-Class)| Text, 10
 | | EntityType | State, County, District, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 10
-| | DistrictType | District, School | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)| Text, 25
+| | DistrictType | District, School | District Types<ul><li>All</li><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)| Text, 25
 | | SchoolType | District, School | School Types<ul><li>All Grades</li><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
 PS | PS | State, County, District, School | Count of registered preschoolers | Double
 KG | KG | State, County, District, School | Count of registered kindergarteners | Double
