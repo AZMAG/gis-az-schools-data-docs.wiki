@@ -47,7 +47,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 :---: | :---: | --- | --- | :---:
 Fiscal Year | FY | State, County, District, School | Fiscal year of student count – i.e. 2019 | Short Integer
 | | SchoolYear | State, County, District, School | School year of student count – i.e. 2018-2019 | Text, 9
-| | EntityID | State, County, District, School | The registered School, District or Charter Holder Entity ID numberThis number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>| Double
+| | EntityID | State, County, District, School | The registered School, District or Charter Holder Entity ID numberThis number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>  [County EntityID](County-EntityID-Data-Dictionary)| Double
 LEA Name | DistrictName | State, County, District, School | Name of District or charter holder | Text, 100
 LEA Entity ID | DistrictEntityID | State, County, District, School | The registered district or charter holder Entity ID number | Double
 School Name | SchoolName | State, County, District, School | Name of school | Text, 100
