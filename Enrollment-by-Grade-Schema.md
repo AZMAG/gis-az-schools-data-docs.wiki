@@ -56,10 +56,10 @@ School Entity ID | SchoolEntityID | State, County, District, School | The regist
 | | SchoolCTDS | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
 | | CountyEntityID | State, County, District, School |<ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>  [County EntityID](County-EntityID-Data-Dictionary)| Double
 | County | CountyName | State, County | Name of County | Text, 25
-| | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul>  [Entity Class](Entity-Class)| Text, 10
+| | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li><li>Unknown</li></ul>  [Entity Class](Entity-Class)| Text, 10
 | | EntityType | State, County, District, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 10
-| | DistrictType | District, School | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>| Text, 25
-| | SchoolType | District, School | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
+| | DistrictType | District, School | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)| Text, 25
+| | SchoolType | District, School | School Types<ul><li>All Grades</li><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
 PS | PS | State, County, District, School | Count of registered preschoolers | Double
 KG | KG | State, County, District, School | Count of registered kindergarteners | Double
 1 | G1 | State, County, District, School | Count of registered 1st graders | Double
