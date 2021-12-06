@@ -18,7 +18,7 @@ The data are created to serve as base information for use in GIS systems for a v
 ### Description
 Count of students in each grade (PK-12) enrolled in each Arizona public school. These data are taken from the official October 1 student count. The enrollment counts are available at the following levels: Statewide, County, LEA (school district), and School.
 
-[Arizona Department of Education](https://www.azed.gov/accountability-research/data/)
+[ADE Accountability & Research](https://www.azed.gov/accountability-research/data/)
 
 This data set features historical data from the 2010-2011 school year to the present. 
 
