@@ -72,4 +72,5 @@ Hispanic/Latino | Hispanic | State, County, District, School | Count includes st
 White | White | State, County, District, School | Count includes only students who reported White as their sole race and did not report Hispanic/Latino ethnicity | Double
 Native Hawaiian/Pacific Islander | PacificIslander | State, County, District, School | Count includes only students who reported Native Hawaiian or Other Pacific Islander as their sole race and did not report Hispanic/Latino ethnicity | Double
 Multiple Races | Multiracial | State, County, District, School | Count includes any combination of two or more races and not Hispanic/Latino ethnicity | Double
+Missing Ethnicity | MissingEthnicity | State, County, District, School | Count includes only students who do not report any ethnicty. | Double
 Total | Total | State, County, District, School | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
