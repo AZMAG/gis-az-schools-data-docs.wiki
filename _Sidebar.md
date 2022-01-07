@@ -38,4 +38,4 @@
 - [[Grades]]
 - [[Title 1 Data Schema]]
 - [[TSG Data Info]]
-- [[School Locations ADE-School Finance]]
+- [[School Locations from ADE School Finance]]
