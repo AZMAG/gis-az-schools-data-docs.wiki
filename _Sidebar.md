@@ -21,6 +21,7 @@
 ### Reference
 
 - [[Abbreviations and Terms]]
+- [[Data Summary Table]]
 - [[County EntityID Data Dictionary]]
 - [[Entity Class]]
 - [[Entity Type]]
