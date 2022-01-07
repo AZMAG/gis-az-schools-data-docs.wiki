@@ -1,5 +1,3 @@
-# School Locations - ADE-School Finance #
-
 School locations are updated on an ongoing basis.
 
 Some of the sources are used to verify school locations and identify new school locations.
