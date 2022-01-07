@@ -20,7 +20,7 @@
 
 ### Reference
 
-- [[Abbreviations & Terms]]
+- [[Abbreviations and Terms]]
 - [[County EntityID Data Dictionary]]
 - [[Entity Class]]
 - [[Entity Type]]
