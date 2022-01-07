@@ -21,3 +21,5 @@ Some of the sources are used to verify school locations and identify new school 
 | Grades | The grade levels served by the school location – i.e. K-8 | Text, 5 |
 
 Source:  [http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx](http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx)
+
+Location to validate school information: http://www.ade.az.gov/edd/
