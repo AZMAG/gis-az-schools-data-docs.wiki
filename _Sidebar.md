@@ -27,6 +27,7 @@
 - [[Entity Type]]
 - [[District Type]]
 - [[School Type]]
+- [[School Class]]
 - [[Model]]
 - [[Content Area]]
 - [[Test Levels]]
