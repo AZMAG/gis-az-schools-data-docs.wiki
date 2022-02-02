@@ -23,6 +23,14 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 ### Data Schema
 **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | --- | :---: | --- | :---:
-Year | FY | School | Fiscal year of student count | Short Integer
-LEA Entity ID | DistrictEntityID | School | The registered district or charter holder Entity ID number | Double
-LEA Name | DistrictName | School | Name of District or charter holder | Text, 100
+Year | FY | - | Fiscal year of student count | Short Integer
+School Year | SchoolYear |  - | Text, 9
+- | CountyEntityID | County | Double
+LEA Entity ID | DistrictEntityID | District | The registered district or charter holder Entity ID number | Double
+LEA Name | DistrictName | District | Name of District or charter holder | Text, 100
+LRE Code | LRECode | District | | Text, 5
+LRE Count | LRECount | District | | Double
+PS SPED Count | PS_SPED_Count | District | | Double
+Percentage | PCT_LRE | District | | Double
+
+LRE Legend can be found here: [LRE Legend PDF](https://www.azed.gov/sites/default/files/2017/04/AzEDS%20SPED%20Codes.pdf)
