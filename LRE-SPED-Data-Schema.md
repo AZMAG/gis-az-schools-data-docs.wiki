@@ -23,14 +23,14 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 ### Data Schema
 **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | --- | :---: | --- | :---:
-Year | FY | - | Fiscal year of student count | Short Integer
-School Year | SchoolYear |  - | Text, 9
-- | CountyEntityID | County | Double
+Year | FY | - | Fiscal year of student count – i.e. 2019 | Short Integer
+School Year | SchoolYear |  - | School year of student count – i.e. 2018-2019 | Text, 9
+|- | CountyEntityID | County | The registered county Entity ID number  [County EntityID](County-EntityID-Data-Dictionary) | Double
 LEA Entity ID | DistrictEntityID | District | The registered district or charter holder Entity ID number | Double
 LEA Name | DistrictName | District | Name of District or charter holder | Text, 100
-LRE Code | LRECode | District | | Text, 5
-LRE Count | LRECount | District | | Double
-PS SPED Count | PS_SPED_Count | District | | Double
+LRE Code | LRECode | District | Least restrictive environment (LRE) school code | Text, 5
+LRE Count | LRECount | District | Count of students who qualify for LRE | Double
+PS SPED Count | PS_SPED_Count | District | SPED Preschools student count | Double
 Percentage | PCT_LRE | District | | Double
 
 LRE Legend can be found here: [LRE Legend PDF](https://www.azed.gov/sites/default/files/2017/04/AzEDS%20SPED%20Codes.pdf)
