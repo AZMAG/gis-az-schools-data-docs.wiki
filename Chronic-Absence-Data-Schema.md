@@ -4,10 +4,10 @@
 `table, absences, chronic, schools, public school, charter school, elementary schools, school district, education, learning sites, ADE, Arizona Department of Education, statewide, AZ, Arizona`
 
 ### Summary
-The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
+Chronic Absence Rate is a measure of how much school a student misses for any reason. It is a measure of how many students miss more than 10% or more than 18 days, including excused and unexcused absences and suspensions. The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
 
 ### Description
-These data contain the chronic absence rate for the state, district, and school levels. Chronic absence is a measure of how much school a student misses for any reason. These absences can be both excused and unexcused. The Chronic Absence Rate is defined as the percentage of students absent from school more than 18 days or 10% of the school year. 
+These data contain the chronic absence rate for the state, district, and school levels. Chronic absence is a measure of how much school a student misses for any reason. The Chronic Absence Rate is defined as the percentage of students absent from school more than 18 days or 10% of the school year, including excused and unexcused absences and suspensions. 
  
 ### Credits
 * Maricopa Association of Governments (MAG) and the MAG member agencies
