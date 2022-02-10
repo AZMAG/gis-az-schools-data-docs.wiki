@@ -23,4 +23,5 @@ ADE | ADE Code | MAG | MAG Code | Definition |
 **Military** | **MI** | **Military**  | 17 | Military - Students who have/had at least one parent serving in the military during the School Year |
 **Foster Care**  | **FC** | **Foster Care** | 18 | Students in foster care |
 **English Learner Cohort** | **EC** | **ELL Cohort** | 19 | Student was previously identified as an English Learner at any point after their first enrollment in school |
-**Missing Ethnicity** | - | **Missing Ethnicity** | 99 | Student not providing any ethnicity during enrollment. |
+**Missing Gender** | - | **Missing Gender** | 98 | Student not providing any gender information during enrollment. |
+**Missing Ethnicity** | - | **Missing Ethnicity** | 99 | Student not providing any ethnicity information during enrollment. |
