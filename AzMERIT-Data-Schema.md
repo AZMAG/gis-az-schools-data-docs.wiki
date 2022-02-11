@@ -51,8 +51,8 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | Charter | CharterSchool | School is a charter school | Text, 1 |
 | - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
 | - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
-| - | ContentArea |   | Short Integer |
-| Subject | ContentAreaDef | Subject tested | Text, 4 |
+| - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
+| Subject | ContentAreaDef | Subject tested <ul><li>ELA = English Language Arts</li><li>MATH = Mathmatics</li></ul>  | Text, 4 |
 | Test Level | TestLevel | Level and subject of assessment, "All Assessment" refers assessments of a subject  | Text, 50 |
 | - | TestLevelNum |   | Short Integer |
 | - | TestLevelName |   | Text, 50 |
