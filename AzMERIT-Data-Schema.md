@@ -48,22 +48,22 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-EntityID-Data-Dictionary) | Double |
 | -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
-| Charter | CharterSchool | State, County, District, School |  | Text, 1 |
-| - | EntityClass | State, County, District, School | Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
-| - | EntityType | State, County, District, School | Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
-| - | ContentArea | State, County, District, School |  | Short Integer |
-| Subject | ContentAreaDef | State, County, District, School |  | Text, 4 |
-| Test Level | TestLevel | State, County, District, School |  | Text, 50 |
-| - | TestLevelNum | State, County, District, School |  | Short Integer |
-| - | TestLevelName | State, County, District, School |  | Text, 50 |
-| - | TestOrder | State, County, District, School |  | Short Integer |
-| - | Subgroup | State, County, District, School | <div>Number used for faster query results</div>[Subgroup](Subgroup)  | Short Integer |
-| Subgroup | SubgroupDef | State, County, District, School | <div>Drill down of subgroups of students, based on data from SAIS.</div> [Subgroup](Subgroup)  | Text, 25 |
-| - | Cohort | State, County, District, School |  | Short Integer |
-| Number Tested | Num_Tested | State, County, District, School |  | Double |
-| Percent Passing | PCT_Passing | State, County, District, School | The percentage of students passing AzMERIT and NCSC. Computed as the percentage of students with valid scores who earned a “Level 3” or “Level 4” | Double |
-| - | PCT_Redacted | State, County, District, School |  | Double |
-| Percent Proficiency Level 1 | PCT_PL1 | State, County, District, School | The percentage of students who earned an AzMERIT score in the "Minimally Proficient" performance or a NCSC performance “Level 1” | Double |
-| Percent Proficiency Level 2 | PCT_PL2 | State, County, District, School | The percentage of students who earned an AzMERIT score in the "Partially Proficient" performance or a NCSC performance “Level 2” | Double |
-| Percent Proficiency Level 3 | PCT_PL3 | State, County, District, School | The percentage of students who earned an AzMERIT score in the "Proficient" performance or a NCSC performance “Level 3”. This is the level determined by the State Board as "Passing" | Double |
-| Percent Proficiency Level 4 | PCT_PL4 | State, County, District, School | The percentage of students who earned an AzMERIT score in the "Highly Proficient" performance or a NCSC performance “Level 4” | Double |
+| Charter | CharterSchool |  | Text, 1 |
+| - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
+| - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
+| - | ContentArea |   | Short Integer |
+| Subject | ContentAreaDef |   | Text, 4 |
+| Test Level | TestLevel |   | Text, 50 |
+| - | TestLevelNum |   | Short Integer |
+| - | TestLevelName |   | Text, 50 |
+| - | TestOrder |   | Short Integer |
+| - | Subgroup |  <div>Number used for faster query results</div>[Subgroup](Subgroup)  | Short Integer |
+| Subgroup | SubgroupDef |  <div>Drill down of subgroups of students, based on data from SAIS.</div> [Subgroup](Subgroup)  | Text, 25 |
+| - | Cohort |   | Short Integer |
+| Number Tested | Num_Tested |   | Double |
+| Percent Passing | PCT_Passing |  The percentage of students passing AzMERIT and NCSC. Computed as the percentage of students with valid scores who earned a “Level 3” or “Level 4” | Double |
+| - | PCT_Redacted |   | Double |
+| Percent Proficiency Level 1 | PCT_PL1 |  The percentage of students who earned an AzMERIT score in the "Minimally Proficient" performance or a NCSC performance “Level 1” | Double |
+| Percent Proficiency Level 2 | PCT_PL2 |  The percentage of students who earned an AzMERIT score in the "Partially Proficient" performance or a NCSC performance “Level 2” | Double |
+| Percent Proficiency Level 3 | PCT_PL3 | The percentage of students who earned an AzMERIT score in the "Proficient" performance or a NCSC performance “Level 3”. This is the level determined by the State Board as "Passing" | Double |
+| Percent Proficiency Level 4 | PCT_PL4 |  The percentage of students who earned an AzMERIT score in the "Highly Proficient" performance or a NCSC performance “Level 4” | Double |
