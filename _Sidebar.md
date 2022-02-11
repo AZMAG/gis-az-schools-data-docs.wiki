@@ -11,11 +11,12 @@
 
 - [[Schools Data Table]]
 - [[Schools Data Schema]]
-- [[FRL Data Schema]]
-- [[Title I Master]]
+- [[AzMERIT Data Schema]]
 - [[MOWR Benchmark Data Schema]]
 - [[Chronic Absence Data Schema]]
 - [[TSG Data Schema]]
+- [[FRL Data Schema]]
+- [[Title I Master]]
 - [[Enrollment by Grade Schema]]
 - [[Enrollment by Race Schema]]
 
