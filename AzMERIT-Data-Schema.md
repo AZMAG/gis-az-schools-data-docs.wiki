@@ -5,28 +5,36 @@
   </div>
 </div>
 
-## Arizona Schools Data Table
+## AzMERIT or AzM2 Data Schema
 
 ### Tags
-`points, locations, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, secondary school, school districts, Arizona Department of Education, ADE, education, statewide, AZ, Arizona`
+` table, data, assessment results, AzMERIT, AzM2, MSSA, SAT, ACT, statewide assessment, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, Arizona Department of Education, ADE, AZ, Arizona`
 
 ### Summary
-Point locations and basic information for preschools, K-12 schools, and district offices in the state Arizona.  The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
+The data are created to serve as base information for use in GIS systems for a variety of planning and analysis purposes. These data do not represent a legal record.
 
 ### Description
-MAG develops annually updated point locations and basic information for preschools, K-12 schools, and district offices in the state Arizona.  The dataset includes public and private PreK-12 school locations.  While some preschools are included, this is not a comprehensive statewide dataset for preschools.  The dataset was built in collaboration with Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG).  The dataset is a general reference for schools or "learning sites" in the state of Arizona.
+This file includes the combined students performance results from the administrations of the AzMERIT statewide assessment, the Multi-State Alternative Assessment (MSAA) alternative statewide assessment, the state administration of the ACT assessment for those schools using it as their state assessment, and the state administration of the SAT assessment for those schools using it as their state assessment. This file contains reports of the percentage of Arizona public school students who passed the statewide assessments and the percentage at each performance level. The report includes percentages for Arizona public schools, districts and charter holders, county, and statewide results.
 
-* [NCES School Search](https://nces.ed.gov/ccd/schoolsearch/)
-* [ADE School Finance](http://www.ade.az.gov/schoolfinance/forms/LEAQuery/InformationRequest.aspx)
-* [ADE School Search](http://www.ade.az.gov/edd/)
-* [ADE School Download](http://www.ade.az.gov/wizard/)
+AzMERIT is Arizona’s statewide achievement test. Arizona public school students in Grades 3 through high school take AzMERIT. Students in Grades 3 through 8 take an assessment in English Language Arts (ELA) and Math at their grade level. Students taking high school level English and Math take End-of-Course assessments that test their proficiency in these subjects.
 
-#### Process to get current list of ADE Schools from AZ Schools Report Cards page
-* Use this URL [https://azreportcards.azed.gov/api/Entity/GetEntityList?fiscalYear=xxxx](https://azreportcards.azed.gov/api/Entity/GetEntityList?fiscalYear=2020)
-* Change Fiscal Year to desired year [.../GetEntityList?fiscalyear=xxxx] - ex: xxxx = 2020
+The Menu of Assessments is a menu of optional assessments a school can choose to offer to its students in Grade 11 in place of the AzMERIT statewide achievement test. 
+
+MSAA is Arizona’s alternate statewide achievement test for eligible students with significant cognitive disabilities. The MSAA alternate assessment is based on alternate achievement standards (AA-AAS) for students with the most significant cognitive disabilities. Eligible Arizona public school students take the MSAA Alternate Assessments for ELA and Mathematics in Grades 3 through 8 and Grade 11.
+
+For more information, including technical reports, on AzMERIT and the Menu of Assessments, please visit the website of the Arizona Department of Education assessment division:
+https://www.azed.gov/assessment/
+
+Valid test results were included for students with an enrollment in an Arizona public school on the first date of the Fall or Spring enrollment test windows. Results are counted at the school in which a student was administered the assessment. If a student took the same assessment in both the Fall and the Spring test window, only the higher of the two scores is included. If a student took a different assessment in the Fall and the Spring test windows, both scores are included. The source of the subgroup and ethnicity data is the Arizona Education Data Standards (AzEDS), which is reported by Districts and Charter Holders to the Arizona Department of Education. 
+
+When a group in this report has 10 or fewer students, showing the achievement information may risk an individual student’s anonymity. In these cases, we do not report any achievement results for that group, and you will see the (“*” or -1) symbol instead. Likewise, when all students in a group score at the same performance level, reporting “100%” or “0%” would violate each student’s anonymity. To protect students' anonymity, we report the percent passing as (">98%" or 99) if either 99% or 100% of students in a group pass and we do not report the breakdown for each performance level. Likewise, we report the percent passing as ("<2%" or 1) if either 1% or 0% of students in a group pass, and we do not report the breakdown for each performance level. 
+
+In addition, rounding the percentages allows us to offer additional anonymity while still providing the most accurate data. Because of this, percentages of the performance levels may not total to 100% or precisely equal the percentage passing. 
+
+This data set features historical data from the 2015-2021 school year to the present. 
 
 ### Credits
-Arizona Department of Education (ADE), Arizona Department of Environmental Quality (ADEQ), and Maricopa Association of Governments (MAG)
+Arizona Department of Education (ADE) and Maricopa Association of Governments (MAG)
 
 ### Use Limitations
 Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use of the data, see Arizona Revised Statutes section 39-121.03.
