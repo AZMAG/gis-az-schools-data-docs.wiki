@@ -40,3 +40,11 @@ Arizona Department of Education (ADE) and Maricopa Association of Governments (M
 Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use of the data, see Arizona Revised Statutes section 39-121.03.
 
 ### Data Schema
+| **ADE Column Name**  | **MAG Column Name** | **Definition &amp; Values** | **Data Type** |
+|----------------|---------------|---------------------|:---------:|
+| -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
+| -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
+| -                | EntityID        | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
+| CountyEntityID | The registered county Entity ID number | Double |
+| DistrictEntityID | The registered district or charter holder Entity ID number | Double |
+| SchoolEntityID | The registered school Entity ID number | Double |
