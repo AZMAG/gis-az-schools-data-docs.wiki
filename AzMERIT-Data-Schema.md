@@ -49,16 +49,16 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
 | Charter | CharterSchool | State, County, District, School |  | Text, 1 |
-| - | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul> | Text, 25 |
-| - | EntityType | State, County, District, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul> | Text, 25 |
+| - | EntityClass | State, County, District, School | Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
+| - | EntityType | State, County, District, School | Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea | State, County, District, School |  | Short Integer |
 | Subject | ContentAreaDef | State, County, District, School |  | Text, 4 |
 | Test Level | TestLevel | State, County, District, School |  | Text, 50 |
 | - | TestLevelNum | State, County, District, School |  | Short Integer |
 | - | TestLevelName | State, County, District, School |  | Text, 50 |
 | - | TestOrder | State, County, District, School |  | Short Integer |
-| - | Subgroup | State, County, District, School | Number used for faster query results<ul><li>0 = All students</li><li>13 = Limited English Proficient = ELL</li><li>12 = Students with Disabilities = SPED</li><li>10 = Free &amp; Reduced Lunch = FRL</li><li>15 _=_ Income Eligibility 1 = Free Lunch</li><li>16 = Income Eligibility 2 = Reduced Lunch</li><li>11 = Migrant</li><li>14 = Homeless</li></ul> | Short Integer |
-| Subgroup | SubgroupDef | State, County, District, School | Drill down of subgroups of students, based on data from SAIS. Groups reported are:<ul><li>All students = Includes all students with no subgroup breakdown</li><li>Limited English Proficient = ELL =Students identified as English language learners</li><li>Students with Disabilities = SPED = Students with a disability</li><li>Free &amp; Reduced Lunch = FRL = Students qualified for free or reduced lunch</li><li>Income Eligibility 1 = Free Lunch = Economically disadvantaged students qualified for free lunch</li><li>Income Eligibility 2 = Reduced Lunch = Economically disadvantaged students qualified for reduced lunch</li><li>Migrant = Students identified as having a Migrant Student need</li><li>Homeless = Students identified as having a homeless student need</li></ul> | Text, 25 |
+| - | Subgroup | State, County, District, School | <div>Number used for faster query results</div>[Subgroup](Subgroup)  | Short Integer |
+| Subgroup | SubgroupDef | State, County, District, School | <div>Drill down of subgroups of students, based on data from SAIS.</div> [Subgroup](Subgroup)  | Text, 25 |
 | - | Cohort | State, County, District, School |  | Short Integer |
 | Number Tested | Num_Tested | State, County, District, School |  | Double |
 | Percent Passing | PCT_Passing | State, County, District, School | The percentage of students passing AzMERIT and NCSC. Computed as the percentage of students with valid scores who earned a “Level 3” or “Level 4” | Double |
