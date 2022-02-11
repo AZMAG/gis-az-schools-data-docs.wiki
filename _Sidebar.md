@@ -17,7 +17,7 @@
 - [[TSG Data Schema]]
 - [[FRL Data Schema]]
 - [[Title I Master]]
-- [[Title 1 Data Schema]]
+- [[Title I Data Schema]]
 - [[Enrollment by Grade Schema]]
 - [[Enrollment by Race Schema]]
 
