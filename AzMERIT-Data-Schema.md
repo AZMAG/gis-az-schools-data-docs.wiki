@@ -48,20 +48,20 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-EntityID-Data-Dictionary) | Double |
 | -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
-| Charter | CharterSchool |  | Text, 1 |
+| Charter | CharterSchool | School is a charter school | Text, 1 |
 | - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
 | - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea |   | Short Integer |
-| Subject | ContentAreaDef |   | Text, 4 |
-| Test Level | TestLevel |   | Text, 50 |
+| Subject | ContentAreaDef | Subject tested | Text, 4 |
+| Test Level | TestLevel | Level and subject of assessment, "All Assessment" refers assessments of a subject  | Text, 50 |
 | - | TestLevelNum |   | Short Integer |
 | - | TestLevelName |   | Text, 50 |
 | - | TestOrder |   | Short Integer |
 | - | Subgroup |  <div>Number used for faster query results</div>[Subgroup](Subgroup)  | Short Integer |
-| Subgroup | SubgroupDef |  <div>Drill down of subgroups of students, based on data from SAIS.</div> [Subgroup](Subgroup)  | Text, 25 |
+| Subgroup | SubgroupDef |  <div>Name of the subgroup being reported, where All Students refers to all students regardless of subgroup. See the Subgroup Data Dictionary for more details.</div> [Subgroup](Subgroup)  | Text, 25 |
 | - | Cohort |   | Short Integer |
-| Number Tested | Num_Tested |   | Double |
-| Percent Passing | PCT_Passing |  The percentage of students passing AzMERIT and NCSC. Computed as the percentage of students with valid scores who earned a “Level 3” or “Level 4” | Double |
+| Number Tested | Num_Tested | Number of students who were administered the test  | Double |
+| Percent Passing | PCT_Passing |  Percent of students who scored at least Proficiency level 3 (Proficient). Computed as the percentage of students with valid scores who earned a “Level 3” or “Level 4” | Double |
 | - | PCT_Redacted |   | Double |
 | Percent Proficiency Level 1 | PCT_PL1 |  The percentage of students who earned an AzMERIT score in the "Minimally Proficient" performance or a NCSC performance “Level 1” | Double |
 | Percent Proficiency Level 2 | PCT_PL2 |  The percentage of students who earned an AzMERIT score in the "Partially Proficient" performance or a NCSC performance “Level 2” | Double |
