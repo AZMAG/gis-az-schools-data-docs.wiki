@@ -1,4 +1,4 @@
-# Grades
+# Grade Levels
 The grade the student is in for the current school year.
 
 Code | MAG | Short | Description
