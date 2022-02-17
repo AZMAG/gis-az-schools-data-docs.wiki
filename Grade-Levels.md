@@ -4,9 +4,9 @@ The grade the student is in for the current school year.
 Grade Level |Code | MAG | Short | Description
 :----:|:----:| :---: | -----| -------
 0 | All | All | All Grades | Contains all grade levels
-- | PSD | PSD | Preschool | Preschool Severe Delay
-- | PS | PS | Preschool | Preschool
-- | KG | KG | Kindergarten | Kindergarten
+0 | PSD | PSD | Preschool | Preschool Severe Delay
+0 | PS | PS | Preschool | Preschool
+0 | KG | KG | Kindergarten | Kindergarten
 1 | 01 | G1 | First Grade | First Grade
 2 | 02 | G2 | Second Grade | Second Grade
 3 | 03 | G3 | Third Grade | Third Grade
