@@ -39,7 +39,7 @@
 - [[Achievement Profile]]
 - [[NCES Locale Codes]]
 - [[A-F Letter Grades]]
-- [[Grades]]
+- [[Grade Levels]]
 - [[TSG Data Info]]
 - [[School Locations from ADE School Finance]]
 - [[School Locations from NCES]]
