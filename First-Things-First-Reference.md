@@ -1,6 +1,12 @@
-# FTF
+# First Things First (FTF)
 
-| FTFID | FTF                                       |
+**FTF Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
+:---: | :---: |:---: | --- | :---: |
+|-| FTFID | FTF Area | First Things First region area id | Short Integer
+FTF Area | FTFArea | FTF Area | First Things First region | Text, 50
+
+## FTF Data Table
+| FTFID | FTFArea                                   |
 | ----- | ----------------------------------------- |
 | 1     | Navajo Nation                             |
 | 2     | Graham/Greenlee                           |
