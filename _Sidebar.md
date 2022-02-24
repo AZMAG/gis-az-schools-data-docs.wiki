@@ -25,7 +25,7 @@
 
 - [[Abbreviations and Terms]]
 - [[Data Summary Table]]
-- [[County EntityID Data Dictionary]]
+- [[County Data Dictionary]]
 - [[Entity Class]]
 - [[Entity Type]]
 - [[District Type]]
