@@ -18,4 +18,4 @@
 | Rising Star      |         1         | Committed to Quality Improvement |
 | No Rating        |         0         | Not Yet Rated                    |     
 
-[Star Rating Info](https://www.azccrr.com/star-rating.html)                                                              |
+[Star Rating Info](https://www.azccrr.com/star-rating.html)
