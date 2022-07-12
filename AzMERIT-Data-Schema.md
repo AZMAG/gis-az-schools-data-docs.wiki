@@ -45,7 +45,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
 | -                | EntityID        | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
-| -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-EntityID-Data-Dictionary) | Double |
+| -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-Data-Dictionary) | Double |
 | -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
 | Charter | CharterSchool | School is a charter school | Text, 1 |
