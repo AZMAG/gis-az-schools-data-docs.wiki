@@ -8,31 +8,31 @@ FTF Area | FTFArea | FTF Area | First Things First region | Text, 50
 ## FTF Data Table
 | FTFID | FTFArea                                   |
 | ----- | ----------------------------------------- |
-| 1     | Navajo Nation                             |
-| 2     | Graham/Greenlee                           |
-| 3     | La Paz/Mohave                             |
-| 4     | Coconino                                  |
-| 5     | Navajo/Apache                             |
-| 6     | Northwest Maricopa                        |
-| 7     | Southwest Maricopa                        |
-| 8     | Southeast Maricopa                        |
-| 9     | East Maricopa                             |
-| 10    | Phoenix South                             |
-| 11    | Cochise                                   |
-| 12    | Phoenix North                             |
-| 13    | Gila                                      |
-| 14    | Colorado River Indian Tribes              |
-| 15    | Tohono O’odham Nation                     |
-| 16    | Gila River Indian Community               |
-| 17    | Salt River Pima-Maricopa Indian Community |
-| 18    | Hualapai Tribe                            |
-| 19    | White Mountain Apache Tribe               |
-| 20    | San Carlos Apache                         |
-| 21    | Yavapai                                   |
-| 22    | Pima North                                |
-| 23    | Pinal                                     |
-| 24    | Santa Cruz                                |
-| 25    | Pima South                                |
-| 26    | Yuma                                      |
-| 27    | Cocopah Tribe                             |
-| 28    | Pascua Yaqui Tribe                        |
+| 1     | Cochise
+| 2     | Coconino
+| 3     | Cocopah Tribe
+| 4     | Colorado River Indian Tribes
+| 5     | East Maricopa
+| 6     | Gila
+| 7     | Gila River Indian Community
+| 8     | Graham-Greenlee
+| 9     | Hualapai Tribe
+| 10    | La Paz-Mohave
+| 11    | Navajo-Apache
+| 12    | Navajo Nation
+| 13    | Northwest Maricopa
+| 14    | Pascua Yaqui Tribe
+| 15    | Phoenix North
+| 16    | Phoenix South
+| 17    | Pima North
+| 18    | Pima South
+| 19    | Pinal
+| 20    | Salt River Pima-Maricopa Indian Community
+| 21    | San Carlos Apache
+| 22    | Santa Cruz
+| 23    | Southeast Maricopa
+| 24    | Southwest Maricopa
+| 25    | Tohono Oodham Nation
+| 26    | White Mountain Apache Tribe
+| 27    | Yavapai
+| 28    | Yuma
