@@ -6,6 +6,8 @@
 
 - [[Home]]
 
+### Data Sets
+- [[MOWR Literacy Plan]]
 
 ### Data Tables
 
