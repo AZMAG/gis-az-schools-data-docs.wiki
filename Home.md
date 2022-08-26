@@ -9,4 +9,4 @@
 
 # AZ Schools Data Schema Wiki
 
-Data located in: I:\Data\Schools\Schools_K12\Longitudinal_Data
+Data located in: I:\Data\Schools\Schools_K12
