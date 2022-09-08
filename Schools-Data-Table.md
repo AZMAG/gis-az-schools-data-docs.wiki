@@ -46,7 +46,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     ADEQ_ID      | State, County, District, School          | The unique identifying number given to the educational site by the Arizona Department of Environmental Quality (ADEQ)                    | Double          |
 |      PreID       | State, County, District, School          | The unique identifying number given to a preschool site.                    | Double          |
 |     MAGSCHID     | State, County, District, School          | Maricopa Association of Governments (MAG) unique school ID                    | Double         |
-|      MAG_ID      | State, County, District, School          | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
+|      MAGEMPID      | State, County, District, School          | Maricopa Association of Governments (MAG) unique Employer database ID                    | Double          |
 |    CountyName    | State, County, District, School | The name of county in which a LEA, district or school is located. - i.e. Maricopa                                                                                              | Text, 25          |
 |   DistrictName   | State, County, District, School | Name of LEA, District or charter holder                                                                                        | Text, 100          |
 |    SchoolName    | State, County, District, School | Name of school                                                                                        | Text, 100          |
@@ -72,8 +72,8 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |       High       |           | Whether a school has a high school grade program [0,1]                     | Short          |
 |      Phone       |           | The phone number of the physical location.  (xxx) xxx-xxxx                    | Text, 14          |
 |     Website      |           | Entity Website                    | Text, 255          |
-|    NCES_LCode    |           | The NCES locale framework number classification                    | Short          |
-|      Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>  [NCES Locale Codes](NCES-Locale-Codes)                  | Text, 25          |
+|    NCES_Code    |           | The NCES locale framework number classification                    | Short          |
+|      NCES_Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>  [NCES Locale Codes](NCES-Locale-Codes)                  | Text, 25          |
 |      Status      |           | Whether the LEA, District or School is open or closed                    | Text, 6          |
 |     ADD_YEAR     |           | What year the information was added to database                    | Short          |
 |     DEL_YEAR     |           | What year the information was deleted from database                    | Short          |
