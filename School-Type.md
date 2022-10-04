@@ -18,4 +18,5 @@ School type identity's grades taught and how or where that education takes place
 | 12 | Residential | |
 | 13 | Preschool | |
 | 14 | Child Care | |
+| 15 | Head Start | |
 | 99 | Unknown | School type is not known  |
