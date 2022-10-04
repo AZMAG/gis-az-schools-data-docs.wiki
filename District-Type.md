@@ -17,4 +17,5 @@ A District is a unit for administration of a school system comprising often comp
 | 10 | Vocational/Technical | All schools in which students are taught the skills needed to perform a particular job |
 | 11 | CTED | |
 | 12 | Child Care | |
+| 15 | Head Start | |
 | 99 | Unknown | The district type is not known  |
