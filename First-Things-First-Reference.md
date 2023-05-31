@@ -6,33 +6,33 @@
 FTF Area | FTFArea | FTF Area | First Things First region | Text, 50
 
 ## FTF Data Table
-| FTFID | FTFArea                                   |
-| ----- | ----------------------------------------- |
-| 1     | Cochise
-| 2     | Coconino
-| 3     | Cocopah Tribe
-| 4     | Colorado River Indian Tribes
-| 5     | East Maricopa
-| 6     | Gila
-| 7     | Gila River Indian Community
-| 8     | Graham-Greenlee
-| 9     | Hualapai Tribe
-| 10    | La Paz-Mohave
-| 11    | Navajo-Apache
-| 12    | Navajo Nation
-| 13    | Northwest Maricopa
-| 14    | Pascua Yaqui Tribe
-| 15    | Phoenix North
-| 16    | Phoenix South
-| 17    | Pima North
-| 18    | Pima South
-| 19    | Pinal
-| 20    | Salt River Pima-Maricopa Indian Community
-| 21    | San Carlos Apache
-| 22    | Santa Cruz
-| 23    | Southeast Maricopa
-| 24    | Southwest Maricopa
-| 25    | Tohono Oodham Nation
-| 26    | White Mountain Apache Tribe
-| 27    | Yavapai
-| 28    | Yuma
+| FTFID | FTFEntityID |                    FTF                    |
+|:-----:|:-----------:|:-----------------------------------------:|
+| 1     | 38301       | Navajo Nation                             |
+| 2     | 38302       | Graham-Greenlee                           |
+| 3     | 38303       | La Paz-Mohave                             |
+| 4     | 38304       | Coconino                                  |
+| 5     | 38305       | Navajo-Apache                             |
+| 6     | 38306       | Northwest Maricopa                        |
+| 7     | 38307       | Southwest Maricopa                        |
+| 8     | 38308       | Southeast Maricopa                        |
+| 9     | 38309       | East Maricopa                             |
+| 10    | 38310       | Phoenix South                             |
+| 11    | 38311       | Cochise                                   |
+| 12    | 38312       | Phoenix North                             |
+| 13    | 38313       | Gila                                      |
+| 14    | 38314       | Colorado River Indian Tribes              |
+| 15    | 38315       | Tohono Oodham Nation                      |
+| 16    | 38316       | Gila River Indian Community               |
+| 17    | 38317       | Salt River Pima-Maricopa Indian Community |
+| 18    | 38318       | Hualapai Tribe                            |
+| 19    | 38319       | White Mountain Apache Tribe               |
+| 20    | 38320       | San Carlos Apache                         |
+| 21    | 38321       | Yavapai                                   |
+| 22    | 38322       | Pima North                                |
+| 23    | 38323       | Pinal                                     |
+| 24    | 38324       | Santa Cruz                                |
+| 25    | 38325       | Pima South                                |
+| 26    | 38326       | Yuma                                      |
+| 27    | 38327       | Cocopah Tribe                             |
+| 28    | 38328       | Pascua Yaqui Tribe                        |
