@@ -6,8 +6,8 @@
 FTF Area | FTFArea | FTF Area | First Things First region | Text, 50
 
 ## FTF Data Table
-| FTFID | FTFEntityID |                    FTF                    |
-|:-----:|:-----------:|:-----------------------------------------:|
+| FTFID | FTFEntityID |                    FTF Community              |
+|:-----:|:-----------:|-----------------------------------------  |
 | 1     | 38301       | Navajo Nation                             |
 | 2     | 38302       | Graham-Greenlee                           |
 | 3     | 38303       | La Paz-Mohave                             |
