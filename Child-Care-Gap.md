@@ -9,4 +9,4 @@
 | FacilityCapacity | Child care spaces offered by legally operated and state-recognized providers, spaces as reported from the facilities dataset received                                          | Double     |
 | Gap              | Child Care Gap calculated for Geography                                                                                 | Double     |
 | PCT_Gap          | Percent Child Care Gap calculated for Geography                                                                         | Double     |
-| Suppress         | Values that need to be suppressed or omitted from the viewer.  0 = Not Suppressed 1 = Suppressed                        | Short      |
+| Suppress         | Values that need to be suppressed or omitted from the viewer. <ul><li> 0 = Not Suppressed</li><li> 1 = Suppressed </li></ul>                       | Short      |
