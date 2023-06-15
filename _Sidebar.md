@@ -14,7 +14,7 @@
 
 - [[Schools Data Table]]
 - [[Schools Data Schema]]
-- [[AzMERIT Data Schema]]
+- [[Assessment Data Schema]]
 - [[MOWR Benchmark Data Schema]]
 - [[Chronic Absence Data Schema]]
 - [[TSG Data Schema]]
