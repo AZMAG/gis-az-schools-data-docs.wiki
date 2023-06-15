@@ -5,7 +5,8 @@
   </div>
 </div>
 
-## AzMERIT or AzM2 Data Schema
+## State Assessment Schema
+### Formally - AzMERIT or AzM2 Data Schema
 
 ### Tags
 ` table, data, assessment results, AzMERIT, AzM2, MSSA, SAT, ACT, statewide assessment, schools, learning sites, public schools, charter schools, middle school, elementary school, grade school, high school, Arizona Department of Education, ADE, AZ, Arizona`
