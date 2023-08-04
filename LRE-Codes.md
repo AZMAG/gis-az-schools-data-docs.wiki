@@ -1,4 +1,4 @@
-# Least restrictive environment (LRE)
+# Least Restrictive Environment (LRE)
 
 Least Restrictive Environment (LRE) means that:
 
