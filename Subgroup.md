@@ -24,5 +24,6 @@ ADE | ADE Code | MAG | MAG Code | Definition |
 **Foster Care**  | **FC** | **Foster Care** | 18 | Students in foster care |
 **English Learner Cohort** | **EC** | **ELL Cohort** | 19 | Student was previously identified as an English Learner at any point after their first enrollment in school |
 **Accommodation** | **AC** | **Accommodation** | 20 | Students that had an assessment accommodation. |
+**Students with Disabilities with Accommodations** | **SPEDAC** | **Accommodation** | 21 | Students that had an assessment accommodation. |
 **Missing Gender** | - | **Missing Gender** | 98 | Student not providing any gender information during enrollment. |
 **Missing Ethnicity** | - | **Missing Ethnicity** | 99 | Student not providing any ethnicity information during enrollment. |
