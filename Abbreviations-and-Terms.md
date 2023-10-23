@@ -10,6 +10,7 @@
 * **Chronic Absence Rate** – Percentage of students absent more than 18 days in a school year.
 * **ELL** – English Language Learner
 * **Enrollment** – In the reports, the graphic enrollment charts show kindergarten through 3rd-grade enrollment compared to total enrollment. Clicking on the graphic will toggle between these two enrollment graphics. In the tabs with tabular data, enrollment is total enrollment.
+* **FAY** - FAY stands for ‘Full Academic Year’ and is defined as students enrolled within the first ten school days of the school’s calendar year and continuously enrolled until the first day of the state spring testing window for AzMERIT and MSAA. Students with breaks in enrollment fewer than 10 calendar days in the same school are still considered FAY. 
 * **First Things First** – (FTF) Results of an FTF survey for the associated FTF council.
 * **Free and Reduced Lunch** – (FRL) Free & Reduced Lunch: percentage of students at the school who qualify for free or reduced lunch.
 * **FRL** – Free and Reduced Lunch
