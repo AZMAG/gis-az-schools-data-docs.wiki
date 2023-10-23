@@ -49,7 +49,9 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-Data-Dictionary) | Double |
 | -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
-| Charter | CharterSchool | School is a charter school | Text, 1 |
+| Charter | Charter | School is a charter school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
+| Alternative | Alternative | Indicates whether the school is an alternative school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
+| FAY Status | FAYStatus | Indicates whether the counts and percentages in the row track FAY or Not FAY students <ul><li>FAY</li><li>Not FAY</li><li>All</li></ul> | Text, 10 |
 | - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
 | - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
