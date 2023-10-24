@@ -57,8 +57,8 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
 | Subject | ContentAreaDef | Subject tested <ul><li>ELA = English Language Arts</li><li>MATH = Mathmatics</li></ul>  | Text, 4 |
 | Test Level | TestLevel | Level and subject of assessment, "All Assessment" refers assessments of a subject  | Text, 50 |
-| - | TestLevelNum |   | Short Integer |
 | - | TestLevelName |   | Text, 50 |
+| - | TestLevelNum |   | Short Integer |
 | - | TestOrder |   | Short Integer |
 | - | Subgroup |  <div>Number used for faster query results</div>[Subgroup](Subgroup)  | Short Integer |
 | Subgroup | SubgroupDef |  <div>Name of the subgroup being reported, where All Students refers to all students regardless of subgroup. See the Subgroup Data Dictionary for more details.</div> [Subgroup](Subgroup)  | Text, 25 |
