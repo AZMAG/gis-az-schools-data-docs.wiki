@@ -42,6 +42,25 @@ Arizona Department of Education (ADE) and Maricopa Association of Governments (M
 ### Use Limitations
 Data may be used only by the licensee and only for the non-commercial purposes stated in such licensee's request. Data is provided on an "as is" basis, with no warranties, express or implied, including, but not limited to, any warranties of accuracy, merchantability or fitness for a particular purpose. The licensee shall be solely responsible, and MAG shall have no liability, for the accuracy, selection, installation, use, efficiency and suitability of any data or documentation provided to licensee by MAG. In no event shall MAG be liable to the licensee for any damages arising from or related to any use or loss of the data. The licensee is advised to use the data with caution and to independently verify accuracy. For information regarding commercial use of the data, see Arizona Revised Statutes section 39-121.03.
 
+### Enrollment Data Sets
+**FiscalYear** | **School Year** | **Source** | **Info** |
+:---: | :---: | :---: | --- |
+2011 | 2010-2011 | ADE | |
+2012 | 2011-2012 | ADE | |
+2013 | 2012-2013 | ADE | |
+2014 | 2013-2014 | ADE | |
+2015 | 2014-2015 | ADE | |
+2016 | 2015-2016 | ADE | |
+2017 | 2016-2017 | ADE | |
+2018 | 2017-2018 | ADE | |
+2019 | 2018-2019 | ADE | |
+2020 | 2019-2020 | ADE | |
+2021 | 2020-2021 | ADE | |
+2022 | 2021-2022 | ADE | |
+2023 | 2022-2023 | ADE | |
+
+
+
 ### Enrollment by Grade
 **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | :---: | --- | --- | :---:
