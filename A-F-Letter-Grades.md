@@ -24,15 +24,19 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 ### Letter Grades Data Sets
 **Fiscal Year** | **School Year** | **File Info** | **Data Source**
 --- | --- | --- | ---
-2011 | 2010-2011 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
-2012 | 2011-2012 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
-2013 | 2012-2013 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
-2014 | 2013-2014 | Not Available | N/A
-2015 | 2014-2015 | Not Available | N/A
-2016 | 2015-2016 | Not Available | N/A
-2017 | 2016-2017 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
-2018 | 2017-2018 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
-2019 | 2018-2019 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online
+2011 | 2010-2011 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2012 | 2011-2012 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2013 | 2012-2013 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2014 | 2013-2014 | Not Available | N/A |
+2015 | 2014-2015 | Not Available | N/A |
+2016 | 2015-2016 | Not Available | N/A |
+2017 | 2016-2017 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2018 | 2017-2018 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2019 | 2018-2019 | I:\Data\Schools\Schools\_K12\LetterGrades\Original\_Data | ADE - Online |
+2020 | 2019-2020 | I:\Data\Schools\Schools\_K12\LetterGrades\Original| ADE - Online | Same as FY2019 Grades
+2021 | 2020-2021 | No Data available | Not Issues this year | Paused because of COVID
+2022 | 2021-2022 | I:\Data\Schools\Schools\_K12\LetterGrades\Original | ADE - Online |
+2023 | 2022-2023 | I:\Data\Schools\Schools\_K12\LetterGrades\Original | ADE - Online |
 
 ### School Letter Grades Data Table
 **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
