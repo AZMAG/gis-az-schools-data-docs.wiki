@@ -16,7 +16,8 @@ School type identity's grades taught and how or where that education takes place
 | 10 | Vocational/Technical | A public school that focuses primarily on providing formal preparation for semiskilled, skilled, technical, or professional occupations for high school-age students.  |
 | 11 | Online | |
 | 12 | Residential | |
-| 13 | Preschool | |
-| 14 | Child Care | |
-| 15 | Head Start | |
+| 13 | Institutional | |
+| 14 | Preschool | |
+| 15 | Child Care | |
+| 16 | Head Start | |
 | 99 | Unknown | School type is not known  |
