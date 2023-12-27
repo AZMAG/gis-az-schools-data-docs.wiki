@@ -51,7 +51,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
 | Charter | Charter | School is a charter school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
 | Alternative | Alternative | Indicates whether the school is an alternative school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
-| FAY Status | FAYStatus | Indicates whether the counts and percentages in the row track FAY or Not FAY students <ul><li>FAY</li><li>Not FAY</li><li>All</li></ul> | Text, 10 |
+| FAY Status | FAYStatus | Indicates whether the counts and percentages in the row track FAY or Not FAY students <ul><li>FAY</li><li>Not FAY</li><li>All</li></ul> FAY stands for ‘Full Academic Year’ and is defined as students enrolled within the first ten school days of the school’s calendar year and continuously enrolled until the first day of the state spring testing window for AzMERIT and MSAA. Students with breaks in enrollment fewer than 10 calendar days in the same school are still considered FAY.  | Text, 10 |
 | - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
 | - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
