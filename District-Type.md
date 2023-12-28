@@ -19,4 +19,5 @@ A District is a unit for administration of a school system comprising often comp
 | 12 | CTED | |
 | 13 | Child Care | |
 | 15 | Head Start | |
+| 17 | Sheriff's Office | |
 | 99 | Unknown | The district type is not known  |
