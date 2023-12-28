@@ -10,4 +10,5 @@ Defines the classification of the overall record.
 | 03 | Alternative | The record is associated with an alternative school, that doesn't provide the typical educational experience. |
 | 04 | Private | The record is associated with a private educational institution.  |
 | 05 | BIA | The record is associated with Bureau of Indian Affairs educational institution.  |
-| 06 | Unknown | The record is not known |
+| 06 | Early Education | The record is associated with child care |
+| 07 | Unknown | The record is not known |
