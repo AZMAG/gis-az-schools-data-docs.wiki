@@ -20,4 +20,5 @@ School type identity's grades taught and how or where that education takes place
 | 14 | Preschool | |
 | 15 | Child Care | |
 | 16 | Head Start | |
+| 17 | Sheriff's Office | |
 | 99 | Unknown | School type is not known  |
