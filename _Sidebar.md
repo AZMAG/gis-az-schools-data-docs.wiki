@@ -35,6 +35,7 @@
 - [[School Type]]
 - [[School Class]]
 - [[Model]]
+- [[FAY Status]]
 - [[Content Area]]
 - [[Test Level Info]]
 - [[Subgroup]]
