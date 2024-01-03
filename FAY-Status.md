@@ -4,7 +4,7 @@ Indicates whether the counts and percentages in the row track FAY or Not FAY stu
 
 | Code | FAY Status | Definition |
 |:----:|:----------:|------------|
-| 0 | ALL | All Students |
+| 0 | All | All Students |
 | 1 | FAY | Students with Full Academic Year |
 | 2 | Not FAY | Students without Full Academic Year |
 
