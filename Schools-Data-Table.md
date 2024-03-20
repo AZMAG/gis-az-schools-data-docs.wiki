@@ -65,7 +65,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     MinGrade     |           | Minimum grade level offered in the school or district.                    | Text, 3          |
 |     MaxGrade     |           | Maximum grade level offered in the school or district.                    | Text, 3          |
 |   GradesServed   |           | The lowest and highest grade level offered in the school or district.                    | Text, 25          |
-|    KinderType    |           | What type of if any Kindergarten programs are available. <ul><li>Full Day</li><li>Half Day</li><li>Half and Full Day</li><li>N/A</li><li>N/R</li></ul>                     | Text, 30          |
+|    KinderType    |           | What type of if any Kindergarten programs are available. <ul><li>Full Day</li><li>Half Day</li><li>Half and Full Day</li><li>N/A</li></ul>                     | Text, 30          |
 |       PreK       |           | Whether a school has a preK school grade program [0,1]                    | Short          |
 |       Elem       |           | Whether a school has a elementary school grade program [0,1]                     | Short          |
 |       Midd       |           | Whether a school has a middle school grade program [0,1]                     | Short          |
