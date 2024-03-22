@@ -66,10 +66,10 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     MaxGrade     |           | Maximum grade level offered in the school or district.                    | Text, 3          |
 |   GradesServed   |           | The lowest and highest grade level offered in the school or district.                    | Text, 25          |
 |    KinderType    |           | What type of if any Kindergarten programs are available. <ul><li>Full Day</li><li>Half Day</li><li>Half and Full Day</li><li>N/A</li></ul>                     | Text, 30          |
-|       PreK       |           | Whether a school has a preK school grade program [0,1]                    | Short          |
-|       Elem       |           | Whether a school has a elementary school grade program [0,1]                     | Short          |
-|       Midd       |           | Whether a school has a middle school grade program [0,1]                     | Short          |
-|       High       |           | Whether a school has a high school grade program [0,1]                     | Short          |
+|       PreK       |           | Whether a school has a preK school grade program, [0,1]                    | Short          |
+|       Elem       |           | Whether a school has a elementary school grade program (kg-5), [0,1]                     | Short          |
+|       Midd       |           | Whether a school has a middle school grade program (6-8), [0,1]                     | Short          |
+|       High       |           | Whether a school has a high school grade program (9-12), [0,1]                     | Short          |
 |      Phone       |           | The phone number of the physical location.  (xxx) xxx-xxxx                    | Text, 14          |
 |     Website      |           | Entity Website                    | Text, 255          |
 |    NCES_Code    |           | The NCES locale framework number classification                    | Short          |
