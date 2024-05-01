@@ -74,6 +74,9 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |     Website      |           | Entity Website                    | Text, 255          |
 |    NCES_Code    |           | The NCES locale framework number classification                    | Short          |
 |      NCES_Locale      |           | The NCES locale framework was designed to provide a general indicator of the type of geographic area where a school is located.<ul><li>City: Large (11)</li><li>City: Midsize (12)</li><li>City: Small (13)</li><li>Suburban: Large (21)</li><li>Suburban: Midsized (22)</li><li>Suburban: Small (23)</li><li>Town: Fringe (31)</li><li>Town: Distant (32)</li><li>Town: Remote (33)</li><li>Rural: Fringe (41)</li></ul>  [NCES Locale Codes](NCES-Locale-Codes)                  | Text, 25          |
+| Urban_Rural      |           | Whether the LEA, District or School is classified as Urban or Rural                                                                       | Text, 5    |
+| maplit |  | Indicates whether the school should be included on the mapLIT site [0 = No,1 = Yes] | Sort |
+| Display | | Indicates whether the school should be included on the Schools site [0 = No,1 = Yes] | Sort |
 |      Status      |           | Whether the LEA, District or School is open or closed                    | Text, 6          |
 |     ADD_YEAR     |           | What year the information was added to database                    | Short          |
 |     DEL_YEAR     |           | What year the information was deleted from database                    | Short          |
@@ -83,3 +86,6 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |       Loc        |           | Whether the site was located, (Y/N)                   | Text, 1          |
 |       lat        |           | latitude, decimal degrees                   | Double          |
 |       lon        |           | longitude, decimal degrees                    | Double          |
+| PSS_School_ID |              |                             | Text, 8 |
+| Charter | | Indicates whether the LEA, District or School is classified as a Charter | Text, 1 |
+| Alternative | | Indicates whether the LEA, District or School is classified as an Alternative School | Text, 1 |
