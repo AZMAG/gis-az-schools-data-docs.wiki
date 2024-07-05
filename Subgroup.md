@@ -27,3 +27,4 @@ ADE | ADE Code | MAG | MAG Code | Definition |
 **Students with Disabilities with Accommodations** | **SAC** | **SPED Accommodation** | 21 | Students that were identified as having a special education need during the Assessment Window and that had an assessment accommodation |
 **Missing Gender** | - | **Missing Gender** | 98 | Student not providing any gender information during enrollment. |
 **Missing Ethnicity** | - | **Missing Ethnicity** | 99 | Student not providing any ethnicity information during enrollment. |
+**EL (Plus FEP 1-4)** | - | **EL (Plus FEP 1-4)** | 22 | EL-FEP includes students who are current English Learners and students who were formerly identified as an EL student within the past four years and have since tested proficient on the English Learner assessment.|
