@@ -26,6 +26,7 @@
 
 ### Reference
 
+- [[Redaction Guidelines]]
 - [[Abbreviations and Terms]]
 - [[Data Summary Table]]
 - [[County Data Dictionary]]
