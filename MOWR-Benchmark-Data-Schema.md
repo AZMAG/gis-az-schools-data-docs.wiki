@@ -13,16 +13,16 @@ Schools create and implement literacy plans to strategically identify and addres
 
 For more information:  https://www.azed.gov/mowr
 
-* FY-2015 - Fall, Winter, Spring
-* FY-2016 - Fall, Winter, Spring
-* FY-2017 - Fall, Winter, Spring
-* FY-2018 - Fall, Winter, Spring
-* FY-2019 - Fall, Winter, Spring
-* FY-2020 - Fall, Winter
-* FY-2021 - Fall, Winter, Spring
+* FY-2015 - Fall, Winter, Spring & STATE, SCH
+* FY-2016 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
+* FY-2017 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
+* FY-2018 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
+* FY-2019 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
+* FY-2020 - Fall, Winter & STATE, COUNTY, LEA, SCH
+* FY-2021 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
 * FY-2022 - Missing
-* FY-2023 - Missing
-* FY-2024 - Fall, Winter
+* FY-2023 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
+* FY-2024 - Fall, Winter, Spring & STATE, COUNTY, LEA, SCH
  
 ### Credits
 * Maricopa Association of Governments (MAG) and the MAG member agencies
@@ -37,15 +37,15 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |:----------------------:|-----------------------------------------------------------------------------------------------------------|-----------|
 | FiscalYear             | Fiscal year of student information                                                                        | Short     |
 | SchoolYear             | School year of student information -i.e. 2018-2019                                                        | Double    |
-| EntityID               | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>             | Double    |
+| EntityID               | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>                              | Double    |
 | CountyEntityID         | <p>The unique identifying number given to the County</p>  [County EntityID](County-EntityID-Data-Dictionary) | Double    |
-| DistrictEntityID       | The unique identifying number given to the registered LEA, District or Charter Holder                     | Double    |
+| LEAEntityID            | The unique identifying number given to the registered LEA, District or Charter Holder                     | Double    |
 | SchoolEntityID         | The unique identifying number given to the registered School or Charter School                            | Double    |
-| CountyName             | The name of county in which a LEA, district or school is located. - i.e. Maricopa                         | Text, 25  |
-| DistrictName           | Name of LEA, District or charter holder                                                                   | Text, 100 |
+| CountyName             | The name of the county in which a LEA, district or school is located. - i.e. Maricopa                     | Text, 25  |
+| LEAName                | Name of LEA or Charter Holder                                                                             | Text, 100 |
 | SchoolName             | Name of school                                                                                            | Text, 100 |
 | DataSource             | Where the data originated                                                                                 | Text, 25  |
-| ReportType             | Whether the record is for a LEA or School                                                                 | Text, 3   |
+| ReportType             | Whether the record is for a LEA or School                                                                 | Text, 6   |
 | Instrument             |                                                                                                           | Text, 75  |
 | AssessmentTool         | The name of the program used for literacy assessment.                                                     | Text, 75  |
 | SubmissionID           | Test ID for school and calendar                                                                           | Double    |
@@ -61,3 +61,6 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | AT_BENCHMARK           | Overall likelihood of achieving subsequent early literacy goals: 80% to 90%                               | Double    |
 | APPR_BENCHMARK         | Overall likelihood of achieving subsequent early literacy goals: 40% to 60%                               | Double    |
 | AT_RISK_BENCHMARK      | Overall likelihood of achieving subsequent early literacy goals: 10% to 20%                               | Double    |
+| PCT_AT_BENCHMARK       |                                                                                                           | Double    |
+| PCT_APPR_BENCHMARK     |                                                                                                           | Double    |
+| PCT_AT_RISK_BENCHMAKR  |                                                                                                           | Double    |
