@@ -63,4 +63,4 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | AT_RISK_BENCHMARK      | Overall likelihood of achieving subsequent early literacy goals: 10% to 20%                               | Double    |
 | PCT_AT_BENCHMARK       |                                                                                                           | Double    |
 | PCT_APPR_BENCHMARK     |                                                                                                           | Double    |
-| PCT_AT_RISK_BENCHMAKR  |                                                                                                           | Double    |
+| PCT_AT_RISK_BENCHMARK  |                                                                                                           | Double    |
