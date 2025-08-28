@@ -23,7 +23,13 @@
 - [[Title I Data Schema]]
 - [[Enrollment by Grade Schema]]
 - [[Enrollment by Race Schema]]
+
+### Early Learning
+
 - [[Early Learning Site Schema Org]]
+- [[Early Learning Reference ]]
+- [[Child Care Gap]]
+- [[TSG Data Info]]
 
 ### Reference
 
@@ -47,13 +53,10 @@
 - [[NCES Locale Codes]]
 - [[A-F Letter Grades]]
 - [[Grade Levels]]
-- [[TSG Data Info]]
 - [[School Locations from ADE School Finance]]
 - [[School Locations from NCES]]
 - [[LRE SPED Data Schema]]
 - [[LRE Codes]]
 - [[First Things First Reference]]
 - [[Read On Reference]]
-- [[Child Care Gap]]
-- [[Early Learning Reference ]]
 - [[Grade Cohort ]]
