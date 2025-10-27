@@ -39,7 +39,7 @@
 - [[County Data Dictionary]]
 - [[Entity Class]]
 - [[Entity Type]]
-- [[District Type]]
+- [[LEA Type]]
 - [[School Type]]
 - [[School Class]]
 - [[Model]]
