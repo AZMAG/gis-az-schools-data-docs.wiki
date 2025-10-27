@@ -58,42 +58,44 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 2021 | 2020-2021 | ADE | |
 2022 | 2021-2022 | ADE | |
 2023 | 2022-2023 | ADE | |
+2024 | 2023-2024 | ADE | |
+2025 | 2024-2025 | ADE | |
 
 
 
 ### Enrollment by Grade
 **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | :---: | --- | --- | :---:
-Fiscal Year | FY | State, County, District, School | Fiscal year of student count – i.e. 2019 | Short Integer
-| | SchoolYear | State, County, District, School | School year of student count – i.e. 2018-2019 | Text, 9
-| | EntityID | State, County, District, School | The registered School, District or Charter Holder Entity ID numberThis number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>  | Double
-LEA Name | DistrictName | State, County, District, School | Name of District or charter holder | Text, 100
-LEA Entity ID | DistrictEntityID | State, County, District, School | The registered district or charter holder Entity ID number | Double
-School Name | SchoolName | State, County, District, School | Name of school | Text, 100
-School Entity ID | SchoolEntityID | State, County, District, School | The registered school Entity ID number – This number should be unique and not duplicated in this column | Double
-| | DistrictCTDS | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
-| | SchoolCTDS | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
-| | CountyEntityID | State, County, District, School |<ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>  [County EntityID](County-EntityID-Data-Dictionary)| Double
+Fiscal Year | FiscalYear | State, County, LEA, School | Fiscal year of student count – i.e. 2019 | Short Integer
+| | SchoolYear | State, County, LEA, School | School year of student count – i.e. 2018-2019 | Text, 9
+| | EntityID | State, County, LEA, School | The registered School, LEA or Charter Holder Entity ID number This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when LEAEntityID is null and SchoolEntityID is null</li><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>  | Double
+LEA Name | LEAName | State, County, LEA, School | Name of LEA or charter holder | Text, 100
+LEA Entity ID | LEAEntityID | State, County, LEA, School | The registered lea or charter holder Entity ID number | Double
+School Name | SchoolName | State, County, LEA, School | Name of school | Text, 100
+School Entity ID | SchoolEntityID | State, County, LEA, School | The registered school Entity ID number – This number should be unique and not duplicated in this column | Double
+| | LEACTDS | State, County, LEA, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public LEA's and charter holders | Text, 9
+| | SchoolCTDS | State, County, LEA, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
+| | CountyEntityID | State, County, LEA, School |<ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>  [County EntityID](County-EntityID-Data-Dictionary)| Double
 | County | CountyName | State, County | Name of County | Text, 25
-| | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li><li>Unknown</li></ul>  [Entity Class](Entity-Class)| Text, 25
-| | EntityType | State, County, District, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 10
-| | DistrictType | District, School | District Types<ul><li>All</li><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)| Text, 25
-| | SchoolType | District, School | School Types<ul><li>All Grades</li><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
-PS | PS | State, County, District, School | Count of registered preschoolers | Double
-KG | KG | State, County, District, School | Count of registered kindergarteners | Double
-1 | G1 | State, County, District, School | Count of registered 1st graders | Double
-2 | G2 | State, County, District, School | Count of registered 2nd graders | Double
-3 | G3 | State, County, District, School | Count of registered 3rd graders | Double
-4 | G4 | State, County, District, School | Count of registered 4th graders | Double
-5 | G5 | State, County, District, School | Count of registered 5th graders | Double
-6 | G6 | State, County, District, School | Count of registered 6th graders | Double
-7 | G7 | State, County, District, School | Count of registered 7th graders | Double
-8 | G8 | State, County, District, School | Count of registered 8th graders | Double
-UE | UE | State, County, District, School | Count of ungraded elementary (valid only for KG age students receiving group B SPED services) | Double
-9 | G9 | State, County, District, School | Count of registered 9th graders | Double
-10 | G10 | State, County, District, School | Count of registered 10th graders | Double
-11 | G11 | State, County, District, School | Count of registered 11th graders | Double
-12 | G12 | State, County, District, School | Count of registered 12th graders | Double
-Total | Total | State, County, District, School | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
+| | EntityClass | State, County, LEA, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li><li>Unknown</li></ul>  [Entity Class](Entity-Class)| Text, 25
+| | EntityType | State, County, LEA, School | Entity Types<ul><li>State</li><li>County</li><li>LEA</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 10
+| | LEAType | LEA, School | LEA Types<ul><li>All</li><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type)| Text, 25
+| | SchoolType | LEA, School | School Types<ul><li>All Grades</li><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
+PS | PS | State, County, LEA, School | Count of registered preschoolers | Double
+KG | KG | State, County, LEA, School | Count of registered kindergarteners | Double
+1 | G1 | State, County, LEA, School | Count of registered 1st graders | Double
+2 | G2 | State, County, LEA, School | Count of registered 2nd graders | Double
+3 | G3 | State, County, LEA, School | Count of registered 3rd graders | Double
+4 | G4 | State, County, LEA, School | Count of registered 4th graders | Double
+5 | G5 | State, County, LEA, School | Count of registered 5th graders | Double
+6 | G6 | State, County, LEA, School | Count of registered 6th graders | Double
+7 | G7 | State, County, LEA, School | Count of registered 7th graders | Double
+8 | G8 | State, County, LEA, School | Count of registered 8th graders | Double
+UE | UE | State, County, LEA, School | Count of ungraded elementary (valid only for KG age students receiving group B SPED services) | Double
+9 | G9 | State, County, LEA, School | Count of registered 9th graders | Double
+10 | G10 | State, County, LEA, School | Count of registered 10th graders | Double
+11 | G11 | State, County, LEA, School | Count of registered 11th graders | Double
+12 | G12 | State, County, LEA, School | Count of registered 12th graders | Double
+Total | Total | State, County, LEA, School | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
 
 
