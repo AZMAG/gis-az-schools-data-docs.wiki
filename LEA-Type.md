@@ -1,8 +1,8 @@
-## District Type
+## LEA Type
 
-A District is a unit for administration of a school system comprising often comprising several schools.
+A LEA (Local Education Agency) is a unit for administration of a school system comprising often comprising several schools.
 
-| Code | District Type | Definition |
+| Code | LEA Type | Definition |
 |:---:|:---:| ---------|
 | 00 | All | All school district types  |
 | 01 | Unified | A unified school district is a school district which includes both elementary school (kindergarten through middle school or junior high) and secondary (grades 9–12) under the same district control. |
