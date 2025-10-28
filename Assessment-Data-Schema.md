@@ -45,9 +45,9 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 |----------------|---------------|---------------------|:---------:|
 | -                | FiscalYear      | Fiscal year of student count – i.e. 2019 | Short |
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
-| -                | EntityID        | The unique identifying number given to the registered LEA, District, Charter Holder, or School. <ul><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
+| -                | EntityID        | The unique identifying number given to the registered LEA, Charter Holder, or School. <ul><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
 | -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-Data-Dictionary) | Double |
-| -                | DistrictEntityID | The registered district or charter holder Entity ID number | Double |
+| -                | LEAEntityID | The registered district or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
 | Charter | Charter | School is a charter school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
 | Alternative | Alternative | Indicates whether the school is an alternative school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
@@ -56,7 +56,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
 | Subject | ContentAreaDef | Subject tested <ul><li>ELA = English Language Arts</li><li>MATH = Mathmatics</li></ul>  | Text, 4 |
-| Test Level | TestLevel | Level and subject of assessment, "All Assessment" refers assessments of a subject  | Text, 50 |
+| Test Level | TestLevelDef | Level and subject of assessment, "All Assessment" refers to assessments of a subject  | Text, 50 |
 | - | TestLevelName |   | Text, 50 |
 | - | TestLevelNum |   | Short Integer |
 | - | TestOrder |   | Short Integer |
