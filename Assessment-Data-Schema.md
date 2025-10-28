@@ -47,13 +47,13 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 | -                | SchoolYear      | School year of student count – i.e. 2018-2019 | Text, 9 |
 | -                | EntityID        | The unique identifying number given to the registered LEA, Charter Holder, or School. <ul><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul> | Double    |
 | -                | CountyEntityID | <div>The registered county Entity ID number</div> [County EntityID](County-Data-Dictionary) | Double |
-| -                | LEAEntityID | The registered district or charter holder Entity ID number | Double |
+| -                | LEAEntityID | The registered lea or charter holder Entity ID number | Double |
 | -                | SchoolEntityID | The registered school Entity ID number | Double |
 | Charter | Charter | School is a charter school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
 | Alternative | Alternative | Indicates whether the school is an alternative school <ul><li>YES = 1</li><li>NO = 2</li></ul> | Text, 1 |
 | FAY Status | FAYStatus | Indicates whether the counts and percentages in the row track FAY or Not FAY students <ul><li>FAY</li><li>Not FAY</li><li>All</li></ul> FAY stands for ‘Full Academic Year’ and is defined as students enrolled within the first ten school days of the school’s calendar year and continuously enrolled until the first day of the state spring testing window for AzMERIT and MSAA. Students with breaks in enrollment fewer than 10 calendar days in the same school are still considered FAY.  | Text, 10 |
 | - | EntityClass |  Defines the classification of the overall record.<ul><li>Unknown</li><li>Public</li><li>Charter</li><li>Private</li><li>BIA</li></ul>   [Entity Class](Entity-class) | Text, 25 |
-| - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>District</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
+| - | EntityType |  Defines the entity type of the overall record.<ul><li>Unknown</li><li>State</li><li>County</li><li>LEA</li><li>School</li></ul>  [Entity Type](Entity-Type) | Text, 25 |
 | - | ContentArea | The content area of the assessment:<ul><li>675 = ELA</li><li>677 = MATH</li></ul>  | Short Integer |
 | Subject | ContentAreaDef | Subject tested <ul><li>ELA = English Language Arts</li><li>MATH = Mathmatics</li></ul>  | Text, 4 |
 | Test Level | TestLevelDef | Level and subject of assessment, "All Assessment" refers to assessments of a subject  | Text, 50 |
