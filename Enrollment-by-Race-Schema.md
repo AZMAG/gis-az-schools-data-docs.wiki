@@ -64,7 +64,7 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 ### Enrollment by Race
 | **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | :---: | --- | --- | :---:
-Fiscal Year | FY | State, County, LEA, School | Fiscal year of student count – i.e. 2019 | Short Integer
+Fiscal Year | FiscalYear | State, County, LEA, School | Fiscal year of student count – i.e. 2019 | Short Integer
 | | SchoolYear | State, County, LEA, School | School year of student count – i.e. 2018-2019 | Text, 9
 | | EntityID | State, County, LEA, School | The registered School, LEA or Charter Holder Entity ID number This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when LEAEntityID is null and SchoolEntityID is null</li><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>| Double
 LEA Name | LEAName | State, County, LEA, School | Name of LEA or charter holder | Text, 100
