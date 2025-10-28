@@ -58,36 +58,38 @@ Data may be used only by the licensee and only for the non-commercial purposes s
 2021 | 2020-2021 | ADE | |
 2022 | 2021-2022 | ADE | |
 2023 | 2022-2023 | ADE | |
+2024 | 2023-2024 | ADE | |
+2025 | 2024-2025 | ADE | |
 
 ### Enrollment by Race
 | **ADE Column Name** | **MAG Column Name** | **Geography** | **Definition &amp; Values** | **Data Type**
 :---: | :---: | --- | --- | :---:
-Fiscal Year | FY | State, County, District, School | Fiscal year of student count – i.e. 2019 | Short Integer
-| | SchoolYear | State, County, District, School | School year of student count – i.e. 2018-2019 | Text, 9
-| | EntityID | State, County, District, School | The registered School, District or Charter Holder Entity ID numberThis number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when DistrictEntityID is null and SchoolEntityID is null</li><li>EntityID = DistrictEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>| Double
-LEA Name | DistrictName | State, County, District, School | Name of District or charter holder | Text, 100
-LEA Entity ID | DistrictEntityID | State, County, District, School | The registered district or charter holder Entity ID number | Double
-School Name | SchoolName | State, County, District, School | Name of school | Text, 100
-School Entity ID | SchoolEntityID | State, County, District, School | The registered school Entity ID number – This number should be unique and not duplicated in this column | Double
-| | DistrictCTDS | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
-| | SchoolCTDS | State, County, District, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
-| | CountyEntityID | State, County, District, School |<ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>  [County Entity ID](County-EntityID-Data-Dictionary)| Double
+Fiscal Year | FY | State, County, LEA, School | Fiscal year of student count – i.e. 2019 | Short Integer
+| | SchoolYear | State, County, LEA, School | School year of student count – i.e. 2018-2019 | Text, 9
+| | EntityID | State, County, LEA, School | The registered School, LEA or Charter Holder Entity ID number This number should be unique and not duplicated in this column.<ul><li>EntityID = CountyEntityID when LEAEntityID is null and SchoolEntityID is null</li><li>EntityID = LEAEntityID when SchoolEntityID is null</li><li>EntityID = SchoolEntityID when SchoolEntityID is not null</li></ul>| Double
+LEA Name | LEAName | State, County, LEA, School | Name of LEA or charter holder | Text, 100
+LEA Entity ID | LEAEntityID | State, County, LEA, School | The registered lea or charter holder Entity ID number | Double
+School Name | SchoolName | State, County, LEA, School | Name of school | Text, 100
+School Entity ID | SchoolEntityID | State, County, LEA, School | The registered school Entity ID number – This number should be unique and not duplicated in this column | Double
+| | LEACTDS | State, County, LEA, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public districts and charter holder districts | Text, 9
+| | SchoolCTDS | State, County, LEA, School | Nine (9) digit number that the Arizona Department of Education uses to identify Arizona public and charter schools | Text, 9
+| | CountyEntityID | State, County, LEA, School |<ul><li>Statewide = -1</li><li>Apache County = 338</li><li>Cochise County = 339</li><li>Coconino County = 340</li><li>Gila County = 341</li><li>Graham County = 342</li><li>Greenlee County = 343</li><li>La Paz County = 352</li><li>Maricopa County = 344</li><li>Mohave County = 345</li><li>Navajo County = 346</li><li>Pima County = 347</li><li>Pinal County = 348</li><li>Santa Cruz County = 349</li><li>Yavapai County = 350</li><li>Yuma County = 351</li></ul>  [County Entity ID](County-EntityID-Data-Dictionary)| Double
 | County | CountyName | State, County | Name of County | Text, 25
-| | EntityClass | State, County, District, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul> [Entity Class](Entity-Class) | Text, 25
-| | EntityType | State, County, District, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul> [Entity Type](Entity-Type) | Text, 10
-| | DistrictType | District, School | District Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [District Type](District-Type) | Text, 25
-| | SchoolType | District, School | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
+| | EntityClass | State, County, LEA, School | Classification of Entity<ul><li>All</li><li>Public</li><li>Charter</li><li>Alternative</li><li>Private</li><li>BIA</li></ul> [Entity Class](Entity-Class) | Text, 25
+| | EntityType | State, County, LEA, School | Entity Types<ul><li>State</li><li>County</li><li>District</li><li>School</li></ul> [Entity Type](Entity-Type) | Text, 10
+| | LEAType | LEA, School | LEA Types<ul><li>Elementary</li><li>Secondary</li><li>Unified</li><li>Charter</li><li>Accommodation</li><li>Residential</li><li>Vocational/Technical</li></ul>  [LEA Type](LEA-Type) | Text, 25
+| | SchoolType | LEA, School | School Types<ul><li>Elementary</li><li>Middle</li><li>High School</li><li>Accommodation</li><li>Residential</li><li>Distance Learning</li></ul>  [School Type](School-Type)| Text, 25
 | | Subgroup | School | Number used for faster query results<ul><li>0 = All students</li><li>13 = Limited English Proficient = ELL</li><li>12 = Students with Disabilities = SPED</li><li>10 = Free &amp; Reduced Lunch = FRL</li><li>15 _=_ Income Eligibility 1 = Free Lunch</li><li>16 = Income Eligibility 2 = Reduced Lunch</li><li>11 = Migrant</li><li>14 = Homeless</li></ul>  [Subgroup](Subgroup)| Short Integer
 Subgroup | SubgroupDef | School | Drilldown of subgroups of students, based on data from SAIS. Groups reported are:<ul><li>All students = Includes all students with no subgroup breakdown</li><li>Limited English Proficient = ELL =Students identified as English language learners</li><li>Students with Disabilities = SPED = Students with a disability</li><li>Free &amp; Reduced Lunch = FRL = Students qualified for free or reduced lunch</li><li>Income Eligibility 1 = Free Lunch = Economically disadvantaged students qualified for free lunch</li><li>Income Eligibility 2 = Reduced Lunch = Economically disadvantaged students qualified for reduced lunch</li><li>Migrant = Students identified as having a Migrant Student need</li><li>Homeless = Students identified as having a homeless student need</li></ul>  [Subgroup](Subgroup)| Text, 25
-Female | Female | State, County, District, School | Count of students who reported Female as their gender | Double
-Male | Male | State, County, District, School | Count of students who reported Male as their gender | Double
-Total | GenderTotal | State, County, District, School | Total count of registered students.  Total may be different from aggregated total due to student redactions.   | Double
-Asian | Asian | State, County, District, School | Count includes only students who reported Asian as their sole race and did not report Hispanic/Latino ethnicity | Double
-American Indian/Alaskan Native | NativeAmerican | State, County, District, School | Count includes only students who reported American Indian or Alaska Native as their sole race and did not report Hispanic/Latino ethnicity | Double
-Black/African American | Black | State, County, District, School | Count includes only students who reported African American as their sole race and did not report Hispanic/Latino ethnicity | Double
-Hispanic/Latino | Hispanic | State, County, District, School | Count includes students of any race who identify as Hispanic or Latino | Double
-White | White | State, County, District, School | Count includes only students who reported White as their sole race and did not report Hispanic/Latino ethnicity | Double
-Native Hawaiian/Pacific Islander | PacificIslander | State, County, District, School | Count includes only students who reported Native Hawaiian or Other Pacific Islander as their sole race and did not report Hispanic/Latino ethnicity | Double
-Multiple Races | Multiracial | State, County, District, School | Count includes any combination of two or more races and not Hispanic/Latino ethnicity | Double
-Missing Ethnicity | MissingEthnicity | State, County, District, School | Count includes only students who do not report any ethnicty. | Double
-Total | Total | State, County, District, School | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
+Female | Female | State, County, LEA, School | Count of students who reported Female as their gender | Double
+Male | Male | State, County, LEA, School | Count of students who reported Male as their gender | Double
+Total | GenderTotal | State, County, LEA, School | Total count of registered students.  Total may be different from aggregated total due to student redactions.   | Double
+Asian | Asian | State, County, LEA, School | Count includes only students who reported Asian as their sole race and did not report Hispanic/Latino ethnicity | Double
+American Indian/Alaskan Native | NativeAmerican | State, County, LEA, School | Count includes only students who reported American Indian or Alaska Native as their sole race and did not report Hispanic/Latino ethnicity | Double
+Black/African American | Black | State, County, LEA, School | Count includes only students who reported African American as their sole race and did not report Hispanic/Latino ethnicity | Double
+Hispanic/Latino | Hispanic | State, County, LEA, School | Count includes students of any race who identify as Hispanic or Latino | Double
+White | White | State, County, LEA, School | Count includes only students who reported White as their sole race and did not report Hispanic/Latino ethnicity | Double
+Native Hawaiian/Pacific Islander | PacificIslander | State, County, LEA, School | Count includes only students who reported Native Hawaiian or Other Pacific Islander as their sole race and did not report Hispanic/Latino ethnicity | Double
+Multiple Races | Multiracial | State, County, LEA, School | Count includes any combination of two or more races and not Hispanic/Latino ethnicity | Double
+Missing Ethnicity | MissingEthnicity | State, County, LEA, School | Count includes only students who do not report any ethnicity. | Double
+Total | Total | State, County, LEA, School | Total count of registered students.  Total may be different from aggregated total due to student redactions. | Double
