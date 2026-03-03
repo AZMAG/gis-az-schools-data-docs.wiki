@@ -26,6 +26,7 @@
 
 ### Early Learning
 
+- [[Early Learning Site Schema]]
 - [[Early Learning Site Schema Org]]
 - [[Early Learning Reference ]]
 - [[Child Care Gap]]
