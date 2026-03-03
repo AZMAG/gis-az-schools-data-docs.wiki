@@ -1,7 +1,7 @@
 # Accreditation Affiliation
 
 | **Data** |                                                  **Definition**                                                 | **Data Type** |
-|:--------:|:---------------------------------------------------------------------------------------------------------------:|:-------------:|
+|:--------:|-----------------------------------------------------------------------------------------------------------------|:-------------:|
 |  AZCASE  | Arizona Center for Afterschool Excellence                                                                       | Text, 10      |
 |  Congnia | Cognia                                                                                                          | Text, 10      |
 |   ACSI   | Association of Christian Schools International                                                                  | Text, 10      |
