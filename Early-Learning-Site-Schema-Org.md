@@ -1,4 +1,4 @@
-# Early Learning Site Schema
+# Early Learning Site Schema Org
 
 This is the original schema
 
