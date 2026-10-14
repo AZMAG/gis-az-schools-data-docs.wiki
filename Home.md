@@ -4,6 +4,6 @@
 
 
 
-# AZ Schools Data Schema Wiki
+# AZ Schools Data Docs Wiki
 
 Data located in: I:\Data\Schools\Schools_K12
